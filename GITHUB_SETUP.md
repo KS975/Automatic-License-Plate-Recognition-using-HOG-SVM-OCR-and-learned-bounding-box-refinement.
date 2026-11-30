@@ -1,5 +1,9 @@
 # Publish the project Git history to GitHub
 
+## Apply the professor-feedback update to an existing V3 repository
+
+If you already published the V3 box-refinement project, extract the feedback delta ZIP over that repository's root, keeping the relative paths intact. The update is based on `d073f771d841b9239b65eccbe504116f2628c6b3` and contains only new or changed files. No Git bundle restore is necessary. Review `git status`, commit the changed files and push to the existing authorized branch. Check the instructor can access the updated branch (or merge the update into the default branch with the team's agreement). The latest README and the revised paper include the data source and project code links.
+
 The distribution ZIP includes the project source and a `ALPR_Research_History.bundle` file. The bundle contains genuine local Git commits from the preserved proposal baseline through the expanded experiments. A local bundle is not a hosted GitHub repository; a team member needs to push the history to GitHub to satisfy the instructor's requested code link.
 
 ## If the team does not yet have a repository

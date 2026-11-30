@@ -1,21 +1,23 @@
-# Project status — Python ALPR prototype
+# Project status — ALPR still-image benchmark
 
 ## Completed and verified
 
-- Built a CPU-only Python program that reads a still image, detects one likely plate, runs OCR on candidate regions, and saves an annotated image.
-- Chose 60 labeled US plate images from the public OpenALPR benchmark and recorded a fixed, non-overlapping 40/10/10 train/validation/test split in `manifest.json`.
-- Trained a small HOG + linear SVM plate detector on 40 training images; used a pretrained RapidOCR model for character recognition.
-- Ran and saved evaluations on the 10 validation and 10 held-out test images. The held-out test gave 8/10 plate detections at IoU ≥ 0.5 and 3/10 complete, correctly localized plate texts. Detailed results are in `results/`.
-- Verified both a correctly read plate and a failure in which a road sign was mistaken for the plate. This is a useful target for improvement.
+- Implemented and evaluated the CPU-only HOG + linear SVM detector, pretrained RapidOCR recognizer, learned candidate ranking and Extra Trees box correction.
+- Expanded to 222 US OpenALPR image/annotation pairs, with frozen active splits and a 15-image label-disjoint reserve for a final test. Dataset source and exact revision are recorded in `manifest_expanded.json`; the public data are obtained with `prepare_data.py`.
+- Retained the unsuccessful expanded-detector study, OCR preprocessing attempts and ranking/refinement experiments. On the same 30 development images, full exact matches rose from 14 (manual score) to 19 (V2 logistic) to 24 (V3). V3 localized 29/30.
+- Compared Logistic Regression, Random Forest and Histogram Gradient Boosting on the same 1,905 out-of-fold training candidates and 714 validation candidates. Evaluated 15 hyperparameter combinations. The existing seven-leaf boosted ranker was retained using the predefined validation selection rule.
+- Replayed all 30 selected validation predictions from original images. Every text and bounding box matched the cached experiment.
+- After locking the selection, evaluated V1, V2, V3 and the selected ranker on the same 15 never-before-predicted reserve images. Exact matches were 3, 1, 6 and 6, respectively. The selected pipeline localized 13/15. Validation accuracy (80%) must not be confused with fresh-test exact accuracy (40%).
+- Added a block diagram, actual step-by-step example, model comparison, hyperparameter and fresh-test plots; updated the executed results notebook and four-page report plus contribution-page draft.
 
-## Planned / not yet completed
+## Submission checks
 
-- Improve the plate detector and candidate selection, ideally with vehicle detection or a stronger pretrained plate model; measure on a larger, more diverse dataset.
-- Test OCR robustness on blur, glare, camera angle, and low resolution, and consider domain-specific OCR fine-tuning.
-- Add video input, frame processing, tracking, and a real timing benchmark, if required for the final project.
-- Evaluate whether NVIDIA TAO/DeepStream and suitable GPU hardware can be used for the final real-time implementation. No TAO training or DeepStream deployment has been performed in this prototype.
-- Integrate teammates' introduction, results discussion, and contribution page in the four-page proposal. Team contributions must reflect each person's actual work.
+- Review [README_FINAL_EVALUATION.md](README_FINAL_EVALUATION.md) and the revised PDF/Word paper in `report/`.
+- Push the supplement to the team's existing GitHub repository and ensure the instructor can access the appropriate branch.
+- Confirm the actual author list and every teammate's contributions before submission.
 
-## Scope of current results
+## Remaining research limitations
 
-The detector uses 40 labeled training images, the OCR weights are pretrained, and the reported test set contains only 10 images. The results show that the full Python pipeline runs, and also make its present limitations clear. Do not present these small-sample numbers as the article's NVIDIA model results or as proven real-time performance.
+- The benchmark is a small still-image, one-plate-per-image study. The selected model did not make all validation improvements generalize; its nine fresh failures include seven localized plates with incorrect text and two localization failures.
+- A plate-specific recognition model or more independent images could be investigated in a subsequent study. The fresh test is now examined and must not be used for retuning or counted again as a new independent test.
+- No TAO/DeepStream, GPU or real-time video experiment has been performed. The NVIDIA article is a reference, not our measured performance.

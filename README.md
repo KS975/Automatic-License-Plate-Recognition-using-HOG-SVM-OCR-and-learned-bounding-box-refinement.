@@ -1,5 +1,7 @@
 # Expanded automatic license plate recognition study
 
+**Professor-feedback supplement (November 30, 2026):** [Three-model exploration, hyperparameters, workflow diagram and fresh test](README_FINAL_EVALUATION.md). Fifteen ranking configurations were compared on the same development data. The existing V3 histogram-boosted ranker remained selected (24/30 validation exact matches). On 15 untouched, label-disjoint reserve images, the locked model recognized 6/15 plates and localized 13/15; the original manual-ranking baseline recognized 3/15. The full replay matched all 30 saved validation predictions. See the [updated results notebook](ALPR_Results_Viewer.ipynb), [full experiment grid](results/model_exploration/validation_grid.csv), [fresh-test results](results/model_exploration/fresh_test_comparison.json), and [revised research summary](report/ALPR_Research_Summary_Revised.pdf). Run `predict_final.py` for the selected pipeline. Earlier experiments remain available below.
+
 **V3 box refinement:** [Measured validation results and usage](README_BOX_REFINEMENT.md). The learned box-correction and candidate-ranking pipeline achieves 24/30 exact matches versus the V2 19/30, and 29/30 correct localizations on the same development images.
 
 **Accuracy optimization update:** [Learned candidate ranker results and usage](README_OPTIMIZATION.md). The selected ranker raises validation exact matches from 14/30 to 19/30. The original proposal and expanded study remain in this repository.
