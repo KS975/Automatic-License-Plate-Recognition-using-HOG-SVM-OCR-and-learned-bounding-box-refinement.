@@ -1,0 +1,24 @@
+{
+  "configuration": "random_forest_n100_depth04",
+  "family": "RandomForest",
+  "parameters": {
+    "n_estimators": 100,
+    "max_depth": 4
+  },
+  "training_seconds": 0.15884550700002364,
+  "images": 30,
+  "localized": 29,
+  "exact": 24,
+  "localization_accuracy": 0.9666666666666667,
+  "exact_accuracy": 0.8,
+  "mean_selected_iou": 0.7350534151814174,
+  "mean_char_similarity": 0.919047619047619,
+  "candidate_count": 714,
+  "positive_candidates": 101,
+  "candidate_precision_at_0_5": 0.7698412698412699,
+  "candidate_recall_at_0_5": 0.9603960396039604,
+  "candidate_f1_at_0_5": 0.8546255506607929,
+  "candidate_average_precision": 0.9421287325217419,
+  "candidate_roc_auc": 0.9910196566149274,
+  "mean_cached_ranking_seconds": 0.02032307369999368
+}

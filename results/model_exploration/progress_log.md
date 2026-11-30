@@ -1,0 +1,43 @@
+- [2026-11-30T14:23:31-08:00] Start fixed-pool model exploration: 80 training images, 1905 candidates, 227 positives; 30 validation images; 15 configurations.
+- [2026-11-30T14:23:31-08:00] V3 reference refit reproduces all 30 saved validation boxes/texts.
+- [2026-11-30T14:23:31-08:00] histgb_leaves07: validation exact 24/30, localization 29/30, mean IoU 0.742, candidate AP 0.876.
+- [2026-11-30T14:23:31-08:00] logistic_C0p1: validation exact 23/30, localization 28/30, mean IoU 0.730, candidate AP 0.774.
+- [2026-11-30T14:23:31-08:00] logistic_C0p5: validation exact 21/30, localization 26/30, mean IoU 0.690, candidate AP 0.767.
+- [2026-11-30T14:23:31-08:00] logistic_C1p0: validation exact 21/30, localization 26/30, mean IoU 0.684, candidate AP 0.765.
+- [2026-11-30T14:23:32-08:00] random_forest_n050_depth04: validation exact 24/30, localization 28/30, mean IoU 0.721, candidate AP 0.961.
+- [2026-11-30T14:23:32-08:00] random_forest_n050_depth08: validation exact 23/30, localization 29/30, mean IoU 0.752, candidate AP 0.936.
+- [2026-11-30T14:23:33-08:00] random_forest_n050_depth12: validation exact 23/30, localization 29/30, mean IoU 0.748, candidate AP 0.935.
+- [2026-11-30T14:23:34-08:00] random_forest_n100_depth04: validation exact 24/30, localization 29/30, mean IoU 0.735, candidate AP 0.942.
+- [2026-11-30T14:23:34-08:00] random_forest_n100_depth08: validation exact 23/30, localization 29/30, mean IoU 0.752, candidate AP 0.950.
+- [2026-11-30T14:23:35-08:00] random_forest_n100_depth12: validation exact 23/30, localization 29/30, mean IoU 0.743, candidate AP 0.946.
+- [2026-11-30T14:23:36-08:00] random_forest_n200_depth04: validation exact 24/30, localization 29/30, mean IoU 0.758, candidate AP 0.945.
+- [2026-11-30T14:23:38-08:00] random_forest_n200_depth08: validation exact 23/30, localization 29/30, mean IoU 0.762, candidate AP 0.955.
+- [2026-11-30T14:23:39-08:00] random_forest_n200_depth12: validation exact 23/30, localization 29/30, mean IoU 0.758, candidate AP 0.952.
+- [2026-11-30T14:23:39-08:00] histgb_leaves05: validation exact 24/30, localization 29/30, mean IoU 0.742, candidate AP 0.896.
+- [2026-11-30T14:23:39-08:00] histgb_leaves15: validation exact 23/30, localization 28/30, mean IoU 0.729, candidate AP 0.898.
+- [2026-11-30T14:23:39-08:00] LOCKED: histgb_leaves07 (24/30 exact; 29/30 localized). Model and reserve list frozen; no reserve inference.
+- [2026-11-30T14:25:26-08:00] Full selected-pipeline validation replay 10/30.
+- [2026-11-30T14:25:31-08:00] Full selected-pipeline validation replay 20/30.
+- [2026-11-30T14:25:36-08:00] Full selected-pipeline validation replay 30/30.
+- [2026-11-30T14:25:36-08:00] Validation replay passed: 30/30 boxes and texts reproduce the locked results.
+- [2026-11-30T14:27:31-08:00] Begin the locked 15-image fresh test. Seven overlapping-label reserve images excluded by the earlier audit. No model selection uses fresh-test results.
+- [2026-11-30T14:27:33-08:00] Fresh test processed 1/15 images for all four configurations.
+- [2026-11-30T14:27:35-08:00] Fresh test processed 2/15 images for all four configurations.
+- [2026-11-30T14:27:36-08:00] Fresh test processed 3/15 images for all four configurations.
+- [2026-11-30T14:27:37-08:00] Fresh test processed 4/15 images for all four configurations.
+- [2026-11-30T14:27:39-08:00] Fresh test processed 5/15 images for all four configurations.
+- [2026-11-30T14:27:41-08:00] Fresh test processed 6/15 images for all four configurations.
+- [2026-11-30T14:27:42-08:00] Fresh test processed 7/15 images for all four configurations.
+- [2026-11-30T14:27:44-08:00] Fresh test processed 8/15 images for all four configurations.
+- [2026-11-30T14:27:45-08:00] Fresh test processed 9/15 images for all four configurations.
+- [2026-11-30T14:27:46-08:00] Fresh test processed 10/15 images for all four configurations.
+- [2026-11-30T14:27:48-08:00] Fresh test processed 11/15 images for all four configurations.
+- [2026-11-30T14:27:50-08:00] Fresh test processed 12/15 images for all four configurations.
+- [2026-11-30T14:27:51-08:00] Fresh test processed 13/15 images for all four configurations.
+- [2026-11-30T14:27:53-08:00] Fresh test processed 14/15 images for all four configurations.
+- [2026-11-30T14:27:54-08:00] Fresh test processed 15/15 images for all four configurations.
+- [2026-11-30T14:27:54-08:00] V1_manual: fresh exact 3/15; localized 13/15; mean CPU 0.240 s/image.
+- [2026-11-30T14:27:54-08:00] V2_logistic: fresh exact 1/15; localized 8/15; mean CPU 0.234 s/image.
+- [2026-11-30T14:27:54-08:00] V3_boosted: fresh exact 6/15; localized 13/15; mean CPU 0.522 s/image.
+- [2026-11-30T14:27:54-08:00] Selected_ranker: fresh exact 6/15; localized 13/15; mean CPU 0.494 s/image.
+- [2026-11-30T14:39:19-08:00] Created five figures from recorded observations, executed the results viewer and verified the four-page report with a separate contribution page. Prepared the V3 overlay package.

@@ -1,0 +1,110 @@
+{
+  "completed_at": "2026-11-30T14:27:54-08:00",
+  "lock_sha256": "89e7df406fce2c4ca15d6b132b90d21f18d924371e62ac646fbe5a66d8e7025e",
+  "selected_configuration": "histgb_leaves07",
+  "images": 15,
+  "results": [
+    {
+      "version": "V1_manual",
+      "images": 15,
+      "localized": 13,
+      "exact": 3,
+      "localization_accuracy": 0.8666666666666667,
+      "exact_accuracy": 0.2,
+      "exact_among_localized": 0.23076923076923078,
+      "mean_selected_iou": 0.5821679174781816,
+      "mean_char_similarity": 0.7660317460317462,
+      "mean_seconds": 0.2398296706667073,
+      "median_seconds": 0.23318396700005906,
+      "exact_wilson_95": [
+        0.07047549346981563,
+        0.45185448715169363
+      ],
+      "localization_wilson_95": [
+        0.6211801716767764,
+        0.9626387408969346
+      ]
+    },
+    {
+      "version": "V2_logistic",
+      "images": 15,
+      "localized": 8,
+      "exact": 1,
+      "localization_accuracy": 0.5333333333333333,
+      "exact_accuracy": 0.06666666666666667,
+      "exact_among_localized": 0.125,
+      "mean_selected_iou": 0.42321036789263317,
+      "mean_char_similarity": 0.6009523809523809,
+      "mean_seconds": 0.2337018843999734,
+      "median_seconds": 0.23740343700001176,
+      "exact_wilson_95": [
+        0.011866895493268553,
+        0.2981652987378003
+      ],
+      "localization_wilson_95": [
+        0.30116980025498397,
+        0.7519046463426261
+      ]
+    },
+    {
+      "version": "V3_boosted",
+      "images": 15,
+      "localized": 13,
+      "exact": 6,
+      "localization_accuracy": 0.8666666666666667,
+      "exact_accuracy": 0.4,
+      "exact_among_localized": 0.46153846153846156,
+      "mean_selected_iou": 0.6902984536059614,
+      "mean_char_similarity": 0.8285714285714286,
+      "mean_seconds": 0.5221888941999926,
+      "median_seconds": 0.5287656880000213,
+      "exact_wilson_95": [
+        0.1982449614134158,
+        0.6425316987937539
+      ],
+      "localization_wilson_95": [
+        0.6211801716767764,
+        0.9626387408969346
+      ]
+    },
+    {
+      "version": "Selected_ranker",
+      "images": 15,
+      "localized": 13,
+      "exact": 6,
+      "localization_accuracy": 0.8666666666666667,
+      "exact_accuracy": 0.4,
+      "exact_among_localized": 0.46153846153846156,
+      "mean_selected_iou": 0.6902984536059614,
+      "mean_char_similarity": 0.8285714285714286,
+      "mean_seconds": 0.4944431180000265,
+      "median_seconds": 0.4886040090000279,
+      "exact_wilson_95": [
+        0.1982449614134158,
+        0.6425316987937539
+      ],
+      "localization_wilson_95": [
+        0.6211801716767764,
+        0.9626387408969346
+      ]
+    }
+  ],
+  "selected_vs_v1": {
+    "both_correct": 3,
+    "improved": 3,
+    "regressed": 0,
+    "both_incorrect": 9
+  },
+  "selected_vs_v3": {
+    "both_correct": 6,
+    "improved": 0,
+    "regressed": 0,
+    "both_incorrect": 9
+  },
+  "selected_outcomes": {
+    "no_correct_localization": 2,
+    "localized_wrong_text": 7,
+    "exact": 6
+  },
+  "note": "All four configurations inferred independently on the same 15 fresh images. Times exclude image loading and model startup. Small sample; not a video benchmark. The older examined 40-image test is a separate historical result."
+}

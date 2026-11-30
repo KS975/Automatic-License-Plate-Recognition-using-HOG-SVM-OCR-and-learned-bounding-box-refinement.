@@ -1,0 +1,24 @@
+{
+  "configuration": "histgb_leaves07",
+  "family": "HistGradientBoosting",
+  "parameters": {
+    "max_leaf_nodes": 7,
+    "learning_rate": 0.1
+  },
+  "training_seconds": 0.08486878799999431,
+  "images": 30,
+  "localized": 29,
+  "exact": 24,
+  "localization_accuracy": 0.9666666666666667,
+  "exact_accuracy": 0.8,
+  "mean_selected_iou": 0.7415639940643408,
+  "mean_char_similarity": 0.919047619047619,
+  "candidate_count": 714,
+  "positive_candidates": 101,
+  "candidate_precision_at_0_5": 0.8660714285714286,
+  "candidate_recall_at_0_5": 0.9603960396039604,
+  "candidate_f1_at_0_5": 0.9107981220657277,
+  "candidate_average_precision": 0.8761354789580352,
+  "candidate_roc_auc": 0.9881123512024937,
+  "mean_cached_ranking_seconds": 0.0005642851666758967
+}

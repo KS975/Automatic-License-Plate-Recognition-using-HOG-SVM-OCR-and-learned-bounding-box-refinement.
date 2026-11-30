@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-11-30T14:27:31-08:00",
+  "lock_sha256": "89e7df406fce2c4ca15d6b132b90d21f18d924371e62ac646fbe5a66d8e7025e",
+  "ranker_sha256": "47bd4c3db5ade367bc9c9e734bb3aa9b3c56d9b4e62a6ca58e675aa689f815a2",
+  "selected_configuration": "histgb_leaves07",
+  "files": [
+    "wts-lg-000087.jpg",
+    "wts-lg-000038.jpg",
+    "car15.jpg",
+    "us2.jpg",
+    "wts-lg-000146.jpg",
+    "car22.jpg",
+    "37170dd1-2802-4e38-b982-c5d07c64ff67.jpg",
+    "wts-lg-000017.jpg",
+    "wts-lg-000061.jpg",
+    "wts-lg-000106.jpg",
+    "car13.jpg",
+    "us6.jpg",
+    "wts-lg-000056.jpg",
+    "wts-lg-000123.jpg",
+    "33fa5185-0286-4e8f-b775-46162eba39d4.jpg"
+  ],
+  "note": "Model parameters were locked before loading the fresh reserve."
+}

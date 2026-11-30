@@ -1,0 +1,166 @@
+{
+  "locked_at": "2026-11-30T14:23:39-08:00",
+  "selected": {
+    "configuration": "histgb_leaves07",
+    "family": "HistGradientBoosting",
+    "parameters": {
+      "max_leaf_nodes": 7,
+      "learning_rate": 0.1
+    },
+    "training_seconds": 0.08486878799999431,
+    "images": 30,
+    "localized": 29,
+    "exact": 24,
+    "localization_accuracy": 0.9666666666666667,
+    "exact_accuracy": 0.8,
+    "mean_selected_iou": 0.7415639940643408,
+    "mean_char_similarity": 0.919047619047619,
+    "candidate_count": 714,
+    "positive_candidates": 101,
+    "candidate_precision_at_0_5": 0.8660714285714286,
+    "candidate_recall_at_0_5": 0.9603960396039604,
+    "candidate_f1_at_0_5": 0.9107981220657277,
+    "candidate_average_precision": 0.8761354789580352,
+    "candidate_roc_auc": 0.9881123512024937,
+    "mean_cached_ranking_seconds": 0.0005642851666758967
+  },
+  "family_best": [
+    {
+      "configuration": "logistic_C0p1",
+      "family": "LogisticRegression",
+      "parameters": {
+        "C": 0.1
+      },
+      "training_seconds": 0.007290142999977434,
+      "images": 30,
+      "localized": 28,
+      "exact": 23,
+      "localization_accuracy": 0.9333333333333333,
+      "exact_accuracy": 0.7666666666666667,
+      "mean_selected_iou": 0.7295759754344463,
+      "mean_char_similarity": 0.9055555555555556,
+      "candidate_count": 714,
+      "positive_candidates": 101,
+      "candidate_precision_at_0_5": 0.7021276595744681,
+      "candidate_recall_at_0_5": 0.9801980198019802,
+      "candidate_f1_at_0_5": 0.8181818181818182,
+      "candidate_average_precision": 0.7736211141825068,
+      "candidate_roc_auc": 0.9787766704892349,
+      "mean_cached_ranking_seconds": 0.00010382989999394947
+    },
+    {
+      "configuration": "random_forest_n100_depth04",
+      "family": "RandomForest",
+      "parameters": {
+        "n_estimators": 100,
+        "max_depth": 4
+      },
+      "training_seconds": 0.15884550700002364,
+      "images": 30,
+      "localized": 29,
+      "exact": 24,
+      "localization_accuracy": 0.9666666666666667,
+      "exact_accuracy": 0.8,
+      "mean_selected_iou": 0.7350534151814174,
+      "mean_char_similarity": 0.919047619047619,
+      "candidate_count": 714,
+      "positive_candidates": 101,
+      "candidate_precision_at_0_5": 0.7698412698412699,
+      "candidate_recall_at_0_5": 0.9603960396039604,
+      "candidate_f1_at_0_5": 0.8546255506607929,
+      "candidate_average_precision": 0.9421287325217419,
+      "candidate_roc_auc": 0.9910196566149274,
+      "mean_cached_ranking_seconds": 0.02032307369999368
+    },
+    {
+      "configuration": "histgb_leaves07",
+      "family": "HistGradientBoosting",
+      "parameters": {
+        "max_leaf_nodes": 7,
+        "learning_rate": 0.1
+      },
+      "training_seconds": 0.08486878799999431,
+      "images": 30,
+      "localized": 29,
+      "exact": 24,
+      "localization_accuracy": 0.9666666666666667,
+      "exact_accuracy": 0.8,
+      "mean_selected_iou": 0.7415639940643408,
+      "mean_char_similarity": 0.919047619047619,
+      "candidate_count": 714,
+      "positive_candidates": 101,
+      "candidate_precision_at_0_5": 0.8660714285714286,
+      "candidate_recall_at_0_5": 0.9603960396039604,
+      "candidate_f1_at_0_5": 0.9107981220657277,
+      "candidate_average_precision": 0.8761354789580352,
+      "candidate_roc_auc": 0.9881123512024937,
+      "mean_cached_ranking_seconds": 0.0005642851666758967
+    }
+  ],
+  "reference_v3": {
+    "configuration": "histgb_leaves07",
+    "family": "HistGradientBoosting",
+    "parameters": {
+      "max_leaf_nodes": 7,
+      "learning_rate": 0.1
+    },
+    "training_seconds": 0.08486878799999431,
+    "images": 30,
+    "localized": 29,
+    "exact": 24,
+    "localization_accuracy": 0.9666666666666667,
+    "exact_accuracy": 0.8,
+    "mean_selected_iou": 0.7415639940643408,
+    "mean_char_similarity": 0.919047619047619,
+    "candidate_count": 714,
+    "positive_candidates": 101,
+    "candidate_precision_at_0_5": 0.8660714285714286,
+    "candidate_recall_at_0_5": 0.9603960396039604,
+    "candidate_f1_at_0_5": 0.9107981220657277,
+    "candidate_average_precision": 0.8761354789580352,
+    "candidate_roc_auc": 0.9881123512024937,
+    "mean_cached_ranking_seconds": 0.0005642851666758967
+  },
+  "ranker_sha256": "47bd4c3db5ade367bc9c9e734bb3aa9b3c56d9b4e62a6ca58e675aa689f815a2",
+  "input_sha256": {
+    "manifest_expanded.json": "0446df749ed89b42a0f890de6b3173c43356e8269513c6edf41655b8db587589",
+    "models/plate_hog_svm.npz": "b566f8ec08879ec3c3231640895a55d66a1eeca074a342fc69e1ba220b16e637",
+    "models/box_refinement/pipeline.joblib": "eec48b43517a704feec62674204f7d81f5fd2dedd9887ffac7900b74acf98388",
+    "results/box_refinement/training_oof_crop_options.json": "d5ce4823ac83c0321e2f612163c1bde343f6581ab1ac23159b9de20cbffe2862",
+    "results/box_refinement/validation_crop_options.json": "c31ddee44a91071b7e1dd0c31b77111d23adcb49672b20c15928bc2b451528fb",
+    "results/experiments/dataset_audit.json": "819fc1453e115f82968f7df69f966805c1cfa41d49935f7676e0f2a095bac41c"
+  },
+  "selection_rule": "Maximize validation exact count, then localization count, then character similarity; V3 preferred on a complete tie.",
+  "fresh_test": {
+    "source_manifest": "manifest_expanded.json",
+    "eligible": [
+      "wts-lg-000087",
+      "wts-lg-000038",
+      "car15",
+      "us2",
+      "wts-lg-000146",
+      "car22",
+      "37170dd1-2802-4e38-b982-c5d07c64ff67",
+      "wts-lg-000017",
+      "wts-lg-000061",
+      "wts-lg-000106",
+      "car13",
+      "us6",
+      "wts-lg-000056",
+      "wts-lg-000123",
+      "33fa5185-0286-4e8f-b775-46162eba39d4"
+    ],
+    "excluded_matching_active_partition": [
+      "wts-lg-000155",
+      "f8fc5e59-9083-466b-ae3f-6b869a0b257b",
+      "wts-lg-000099",
+      "wts-lg-000115",
+      "wts-lg-000101",
+      "wts-lg-000128",
+      "wts-lg-000195"
+    ],
+    "selection_rule": "All reserve images with no audited image/label overlap with any active partition; keep manifest order.",
+    "status": "No reserve inference in model exploration."
+  },
+  "reserve_inference_performed": false
+}

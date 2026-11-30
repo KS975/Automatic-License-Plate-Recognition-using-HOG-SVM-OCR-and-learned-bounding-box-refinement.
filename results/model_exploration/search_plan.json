@@ -1,0 +1,279 @@
+{
+  "grid": [
+    {
+      "configuration": "histgb_leaves07",
+      "family": "HistGradientBoosting",
+      "varied": {
+        "max_leaf_nodes": 7,
+        "learning_rate": 0.1
+      },
+      "effective": {
+        "max_iter": 90,
+        "min_samples_leaf": 15,
+        "l2_regularization": 2.0,
+        "class_weight": "balanced",
+        "random_state": 42,
+        "max_leaf_nodes": 7,
+        "learning_rate": 0.1
+      }
+    },
+    {
+      "configuration": "logistic_C0p1",
+      "family": "LogisticRegression",
+      "varied": {
+        "C": 0.1
+      },
+      "effective": {
+        "max_iter": 1000,
+        "class_weight": "balanced",
+        "random_state": 42,
+        "C": 0.1
+      }
+    },
+    {
+      "configuration": "logistic_C0p5",
+      "family": "LogisticRegression",
+      "varied": {
+        "C": 0.5
+      },
+      "effective": {
+        "max_iter": 1000,
+        "class_weight": "balanced",
+        "random_state": 42,
+        "C": 0.5
+      }
+    },
+    {
+      "configuration": "logistic_C1p0",
+      "family": "LogisticRegression",
+      "varied": {
+        "C": 1.0
+      },
+      "effective": {
+        "max_iter": 1000,
+        "class_weight": "balanced",
+        "random_state": 42,
+        "C": 1.0
+      }
+    },
+    {
+      "configuration": "random_forest_n050_depth04",
+      "family": "RandomForest",
+      "varied": {
+        "n_estimators": 50,
+        "max_depth": 4
+      },
+      "effective": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "n_jobs": 2,
+        "random_state": 42,
+        "n_estimators": 50,
+        "max_depth": 4
+      }
+    },
+    {
+      "configuration": "random_forest_n050_depth08",
+      "family": "RandomForest",
+      "varied": {
+        "n_estimators": 50,
+        "max_depth": 8
+      },
+      "effective": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "n_jobs": 2,
+        "random_state": 42,
+        "n_estimators": 50,
+        "max_depth": 8
+      }
+    },
+    {
+      "configuration": "random_forest_n050_depth12",
+      "family": "RandomForest",
+      "varied": {
+        "n_estimators": 50,
+        "max_depth": 12
+      },
+      "effective": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "n_jobs": 2,
+        "random_state": 42,
+        "n_estimators": 50,
+        "max_depth": 12
+      }
+    },
+    {
+      "configuration": "random_forest_n100_depth04",
+      "family": "RandomForest",
+      "varied": {
+        "n_estimators": 100,
+        "max_depth": 4
+      },
+      "effective": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "n_jobs": 2,
+        "random_state": 42,
+        "n_estimators": 100,
+        "max_depth": 4
+      }
+    },
+    {
+      "configuration": "random_forest_n100_depth08",
+      "family": "RandomForest",
+      "varied": {
+        "n_estimators": 100,
+        "max_depth": 8
+      },
+      "effective": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "n_jobs": 2,
+        "random_state": 42,
+        "n_estimators": 100,
+        "max_depth": 8
+      }
+    },
+    {
+      "configuration": "random_forest_n100_depth12",
+      "family": "RandomForest",
+      "varied": {
+        "n_estimators": 100,
+        "max_depth": 12
+      },
+      "effective": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "n_jobs": 2,
+        "random_state": 42,
+        "n_estimators": 100,
+        "max_depth": 12
+      }
+    },
+    {
+      "configuration": "random_forest_n200_depth04",
+      "family": "RandomForest",
+      "varied": {
+        "n_estimators": 200,
+        "max_depth": 4
+      },
+      "effective": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "n_jobs": 2,
+        "random_state": 42,
+        "n_estimators": 200,
+        "max_depth": 4
+      }
+    },
+    {
+      "configuration": "random_forest_n200_depth08",
+      "family": "RandomForest",
+      "varied": {
+        "n_estimators": 200,
+        "max_depth": 8
+      },
+      "effective": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "n_jobs": 2,
+        "random_state": 42,
+        "n_estimators": 200,
+        "max_depth": 8
+      }
+    },
+    {
+      "configuration": "random_forest_n200_depth12",
+      "family": "RandomForest",
+      "varied": {
+        "n_estimators": 200,
+        "max_depth": 12
+      },
+      "effective": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "n_jobs": 2,
+        "random_state": 42,
+        "n_estimators": 200,
+        "max_depth": 12
+      }
+    },
+    {
+      "configuration": "histgb_leaves05",
+      "family": "HistGradientBoosting",
+      "varied": {
+        "max_leaf_nodes": 5,
+        "learning_rate": 0.1
+      },
+      "effective": {
+        "max_iter": 90,
+        "min_samples_leaf": 15,
+        "l2_regularization": 2.0,
+        "class_weight": "balanced",
+        "random_state": 42,
+        "max_leaf_nodes": 5,
+        "learning_rate": 0.1
+      }
+    },
+    {
+      "configuration": "histgb_leaves15",
+      "family": "HistGradientBoosting",
+      "varied": {
+        "max_leaf_nodes": 15,
+        "learning_rate": 0.1
+      },
+      "effective": {
+        "max_iter": 90,
+        "min_samples_leaf": 15,
+        "l2_regularization": 2.0,
+        "class_weight": "balanced",
+        "random_state": 42,
+        "max_leaf_nodes": 15,
+        "learning_rate": 0.1
+      }
+    }
+  ],
+  "selection_metric": "Full exact recognition, then localization count, then mean character similarity; complete tie keeps earlier configuration (V3 first).",
+  "reserve": {
+    "source_manifest": "manifest_expanded.json",
+    "eligible": [
+      "wts-lg-000087",
+      "wts-lg-000038",
+      "car15",
+      "us2",
+      "wts-lg-000146",
+      "car22",
+      "37170dd1-2802-4e38-b982-c5d07c64ff67",
+      "wts-lg-000017",
+      "wts-lg-000061",
+      "wts-lg-000106",
+      "car13",
+      "us6",
+      "wts-lg-000056",
+      "wts-lg-000123",
+      "33fa5185-0286-4e8f-b775-46162eba39d4"
+    ],
+    "excluded_matching_active_partition": [
+      "wts-lg-000155",
+      "f8fc5e59-9083-466b-ae3f-6b869a0b257b",
+      "wts-lg-000099",
+      "wts-lg-000115",
+      "wts-lg-000101",
+      "wts-lg-000128",
+      "wts-lg-000195"
+    ],
+    "selection_rule": "All reserve images with no audited image/label overlap with any active partition; keep manifest order.",
+    "status": "No reserve inference in model exploration."
+  }
+}

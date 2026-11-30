@@ -1,0 +1,25 @@
+{
+  "selected_configuration": "histgb_leaves07",
+  "lock_sha256": "89e7df406fce2c4ca15d6b132b90d21f18d924371e62ac646fbe5a66d8e7025e",
+  "matching_saved_boxes_and_texts": 30,
+  "passed": true,
+  "images": 30,
+  "localized": 29,
+  "exact": 24,
+  "localization_accuracy": 0.9666666666666667,
+  "exact_accuracy": 0.8,
+  "exact_among_localized": 0.8275862068965517,
+  "mean_selected_iou": 0.7415639940643408,
+  "mean_char_similarity": 0.919047619047619,
+  "mean_seconds": 0.47645829470001594,
+  "median_seconds": 0.4700034229999801,
+  "exact_wilson_95": [
+    0.6269430358685175,
+    0.9049489282271013
+  ],
+  "localization_wilson_95": [
+    0.8332960900859082,
+    0.9940914096183874
+  ],
+  "note": "Full inference on the development validation split; not an independent test."
+}

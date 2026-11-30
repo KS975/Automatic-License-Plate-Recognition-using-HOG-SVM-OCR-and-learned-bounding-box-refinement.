@@ -1,0 +1,4 @@
+Illustrative development image: wts-lg-000165.jpg
+Source: https://github.com/openalpr/benchmarks/tree/9790ed20d475be1e940a7e2a3f492a97c2ebed9b/endtoend/us
+OpenALPR benchmarks, AGPL-3.0. Photo cropped and annotated for educational evaluation.
+See ../../../THIRD_PARTY_NOTICES.md and ../../../OPENALPR_LICENSE.txt.

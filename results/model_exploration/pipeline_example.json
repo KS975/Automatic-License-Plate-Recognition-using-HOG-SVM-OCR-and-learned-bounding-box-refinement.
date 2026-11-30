@@ -1,0 +1,252 @@
+{
+  "split": "development validation",
+  "file": "wts-lg-000165.jpg",
+  "annotation": {
+    "box": [
+      842,
+      282,
+      141,
+      70
+    ],
+    "text": "CGT2069"
+  },
+  "proposal_count": 8,
+  "unique_crop_alternatives": 24,
+  "original_proposals": [
+    {
+      "box": [
+        916,
+        297,
+        68,
+        34
+      ],
+      "text": "2069",
+      "ocr_score": 0.99974,
+      "detector_score": 1.3317388193681836,
+      "variant": "original",
+      "parent_index": 0,
+      "anchor_box": [
+        916,
+        297,
+        68,
+        34
+      ],
+      "anchor_text": "2069",
+      "anchor_ocr_score": 0.99974
+    },
+    {
+      "box": [
+        890,
+        517,
+        68,
+        34
+      ],
+      "text": "TTI",
+      "ocr_score": 0.51529,
+      "detector_score": 1.3167946371249855,
+      "variant": "original",
+      "parent_index": 1,
+      "anchor_box": [
+        890,
+        517,
+        68,
+        34
+      ],
+      "anchor_text": "TTI",
+      "anchor_ocr_score": 0.51529
+    },
+    {
+      "box": [
+        837,
+        290,
+        129,
+        64
+      ],
+      "text": "CGT2069",
+      "ocr_score": 0.86754,
+      "detector_score": 1.2673518164083362,
+      "variant": "original",
+      "parent_index": 2,
+      "anchor_box": [
+        837,
+        290,
+        129,
+        64
+      ],
+      "anchor_text": "CGT2069",
+      "anchor_ocr_score": 0.86754
+    },
+    {
+      "box": [
+        856,
+        300,
+        86,
+        43
+      ],
+      "text": "CGT20",
+      "ocr_score": 0.98493,
+      "detector_score": 1.2197751821950078,
+      "variant": "original",
+      "parent_index": 3,
+      "anchor_box": [
+        856,
+        300,
+        86,
+        43
+      ],
+      "anchor_text": "CGT20",
+      "anchor_ocr_score": 0.98493
+    },
+    {
+      "box": [
+        880,
+        168,
+        64,
+        32
+      ],
+      "text": "M",
+      "ocr_score": 0.74059,
+      "detector_score": 1.2177887633442879,
+      "variant": "original",
+      "parent_index": 4,
+      "anchor_box": [
+        880,
+        168,
+        64,
+        32
+      ],
+      "anchor_text": "M",
+      "anchor_ocr_score": 0.74059
+    },
+    {
+      "box": [
+        503,
+        387,
+        72,
+        36
+      ],
+      "text": "M",
+      "ocr_score": 0.27398,
+      "detector_score": 1.0390169948805124,
+      "variant": "original",
+      "parent_index": 5,
+      "anchor_box": [
+        503,
+        387,
+        72,
+        36
+      ],
+      "anchor_text": "M",
+      "anchor_ocr_score": 0.27398
+    },
+    {
+      "box": [
+        858,
+        515,
+        76,
+        38
+      ],
+      "text": "ME",
+      "ocr_score": 0.32027,
+      "detector_score": 1.0379011975601315,
+      "variant": "original",
+      "parent_index": 6,
+      "anchor_box": [
+        858,
+        515,
+        76,
+        38
+      ],
+      "anchor_text": "ME",
+      "anchor_ocr_score": 0.32027
+    },
+    {
+      "box": [
+        504,
+        168,
+        64,
+        32
+      ],
+      "text": "1",
+      "ocr_score": 0.67988,
+      "detector_score": 1.0176303158514202,
+      "variant": "original",
+      "parent_index": 7,
+      "anchor_box": [
+        504,
+        168,
+        64,
+        32
+      ],
+      "anchor_text": "1",
+      "anchor_ocr_score": 0.67988
+    }
+  ],
+  "manual_baseline": {
+    "box": [
+      856,
+      300,
+      86,
+      43
+    ],
+    "text": "CGT20",
+    "ocr_score": 0.98493,
+    "detector_score": 1.2197751821950078,
+    "variant": "original",
+    "parent_index": 3,
+    "anchor_box": [
+      856,
+      300,
+      86,
+      43
+    ],
+    "anchor_text": "CGT20",
+    "anchor_ocr_score": 0.98493
+  },
+  "selected_anchor": {
+    "box": [
+      856,
+      300,
+      86,
+      43
+    ],
+    "text": "CGT20",
+    "ocr_score": 0.98493,
+    "detector_score": 1.2197751821950078,
+    "variant": "original",
+    "parent_index": 3,
+    "anchor_box": [
+      856,
+      300,
+      86,
+      43
+    ],
+    "anchor_text": "CGT20",
+    "anchor_ocr_score": 0.98493
+  },
+  "selected_prediction": {
+    "box": [
+      842,
+      291,
+      126,
+      62
+    ],
+    "text": "CGT2069",
+    "ocr_score": 0.98092,
+    "detector_score": 1.2197751821950078,
+    "variant": "full",
+    "parent_index": 3,
+    "anchor_box": [
+      856,
+      300,
+      86,
+      43
+    ],
+    "anchor_text": "CGT20",
+    "anchor_ocr_score": 0.98493
+  },
+  "selected_ranker_score": 0.9921231210550444,
+  "anchor_iou": 0.37467071935153246,
+  "selected_iou": 0.7689075630251331,
+  "selection_note": "Illustrative successful validation case chosen after locking model; not a test-performance estimate."
+}

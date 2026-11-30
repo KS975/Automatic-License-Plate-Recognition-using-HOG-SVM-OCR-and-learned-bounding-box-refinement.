@@ -1,0 +1,21 @@
+Offline guard verified: IPv4 socket creation denied; no outbound inference traffic allowed.
+[2026-11-30T14:27:31-08:00] Begin the locked 15-image fresh test. Seven overlapping-label reserve images excluded by the earlier audit. No model selection uses fresh-test results.
+[2026-11-30T14:27:33-08:00] Fresh test processed 1/15 images for all four configurations.
+[2026-11-30T14:27:35-08:00] Fresh test processed 2/15 images for all four configurations.
+[2026-11-30T14:27:36-08:00] Fresh test processed 3/15 images for all four configurations.
+[2026-11-30T14:27:37-08:00] Fresh test processed 4/15 images for all four configurations.
+[2026-11-30T14:27:39-08:00] Fresh test processed 5/15 images for all four configurations.
+[2026-11-30T14:27:41-08:00] Fresh test processed 6/15 images for all four configurations.
+[2026-11-30T14:27:42-08:00] Fresh test processed 7/15 images for all four configurations.
+[2026-11-30T14:27:44-08:00] Fresh test processed 8/15 images for all four configurations.
+[2026-11-30T14:27:45-08:00] Fresh test processed 9/15 images for all four configurations.
+[2026-11-30T14:27:46-08:00] Fresh test processed 10/15 images for all four configurations.
+[2026-11-30T14:27:48-08:00] Fresh test processed 11/15 images for all four configurations.
+[2026-11-30T14:27:50-08:00] Fresh test processed 12/15 images for all four configurations.
+[2026-11-30T14:27:51-08:00] Fresh test processed 13/15 images for all four configurations.
+[2026-11-30T14:27:53-08:00] Fresh test processed 14/15 images for all four configurations.
+[2026-11-30T14:27:54-08:00] Fresh test processed 15/15 images for all four configurations.
+[2026-11-30T14:27:54-08:00] V1_manual: fresh exact 3/15; localized 13/15; mean CPU 0.240 s/image.
+[2026-11-30T14:27:54-08:00] V2_logistic: fresh exact 1/15; localized 8/15; mean CPU 0.234 s/image.
+[2026-11-30T14:27:54-08:00] V3_boosted: fresh exact 6/15; localized 13/15; mean CPU 0.522 s/image.
+[2026-11-30T14:27:54-08:00] Selected_ranker: fresh exact 6/15; localized 13/15; mean CPU 0.494 s/image.

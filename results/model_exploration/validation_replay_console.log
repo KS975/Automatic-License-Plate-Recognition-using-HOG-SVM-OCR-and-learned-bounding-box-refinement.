@@ -1,0 +1,5 @@
+Offline guard verified: IPv4 socket creation denied; no outbound inference traffic allowed.
+[2026-11-30T14:25:26-08:00] Full selected-pipeline validation replay 10/30.
+[2026-11-30T14:25:31-08:00] Full selected-pipeline validation replay 20/30.
+[2026-11-30T14:25:36-08:00] Full selected-pipeline validation replay 30/30.
+[2026-11-30T14:25:36-08:00] Validation replay passed: 30/30 boxes and texts reproduce the locked results.

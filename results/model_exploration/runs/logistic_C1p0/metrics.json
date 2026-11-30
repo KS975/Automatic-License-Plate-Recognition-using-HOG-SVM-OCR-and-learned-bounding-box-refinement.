@@ -1,0 +1,23 @@
+{
+  "configuration": "logistic_C1p0",
+  "family": "LogisticRegression",
+  "parameters": {
+    "C": 1.0
+  },
+  "training_seconds": 0.0074781649999522415,
+  "images": 30,
+  "localized": 26,
+  "exact": 21,
+  "localization_accuracy": 0.8666666666666667,
+  "exact_accuracy": 0.7,
+  "mean_selected_iou": 0.6837290178397074,
+  "mean_char_similarity": 0.8246031746031746,
+  "candidate_count": 714,
+  "positive_candidates": 101,
+  "candidate_precision_at_0_5": 0.7196969696969697,
+  "candidate_recall_at_0_5": 0.9405940594059405,
+  "candidate_f1_at_0_5": 0.8154506437768241,
+  "candidate_average_precision": 0.7645596920593013,
+  "candidate_roc_auc": 0.9742380437064914,
+  "mean_cached_ranking_seconds": 0.00010436563334981959
+}
