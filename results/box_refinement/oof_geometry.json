@@ -1,0 +1,95 @@
+{
+  "results": [
+    {
+      "model": "original",
+      "strength": "identity",
+      "images": 80,
+      "proposal_coverage_iou_0_5": 71,
+      "proposal_coverage_iou_0_7": 30,
+      "mean_best_iou": 0.6333151987639308,
+      "mean_near_proposal_iou": 0.5341052929163511
+    },
+    {
+      "model": "median",
+      "strength": "soft",
+      "images": 80,
+      "proposal_coverage_iou_0_5": 70,
+      "proposal_coverage_iou_0_7": 27,
+      "mean_best_iou": 0.6266510218235112,
+      "mean_near_proposal_iou": 0.5310857837928263
+    },
+    {
+      "model": "median",
+      "strength": "full",
+      "images": 80,
+      "proposal_coverage_iou_0_5": 70,
+      "proposal_coverage_iou_0_7": 24,
+      "mean_best_iou": 0.6215871329512149,
+      "mean_near_proposal_iou": 0.5290206690484194
+    },
+    {
+      "model": "ridge_compact",
+      "strength": "soft",
+      "images": 80,
+      "proposal_coverage_iou_0_5": 76,
+      "proposal_coverage_iou_0_7": 64,
+      "mean_best_iou": 0.7551290824677696,
+      "mean_near_proposal_iou": 0.697218921133677
+    },
+    {
+      "model": "ridge_compact",
+      "strength": "full",
+      "images": 80,
+      "proposal_coverage_iou_0_5": 76,
+      "proposal_coverage_iou_0_7": 62,
+      "mean_best_iou": 0.7663160422339551,
+      "mean_near_proposal_iou": 0.7233464474951358
+    },
+    {
+      "model": "ridge_hog",
+      "strength": "soft",
+      "images": 80,
+      "proposal_coverage_iou_0_5": 74,
+      "proposal_coverage_iou_0_7": 65,
+      "mean_best_iou": 0.7654264127493382,
+      "mean_near_proposal_iou": 0.7143193977655996
+    },
+    {
+      "model": "ridge_hog",
+      "strength": "full",
+      "images": 80,
+      "proposal_coverage_iou_0_5": 75,
+      "proposal_coverage_iou_0_7": 64,
+      "mean_best_iou": 0.7709136492467434,
+      "mean_near_proposal_iou": 0.7497712707402157
+    },
+    {
+      "model": "extra_trees",
+      "strength": "soft",
+      "images": 80,
+      "proposal_coverage_iou_0_5": 75,
+      "proposal_coverage_iou_0_7": 56,
+      "mean_best_iou": 0.7370245460762408,
+      "mean_near_proposal_iou": 0.6625815133303277
+    },
+    {
+      "model": "extra_trees",
+      "strength": "full",
+      "images": 80,
+      "proposal_coverage_iou_0_5": 76,
+      "proposal_coverage_iou_0_7": 67,
+      "mean_best_iou": 0.7872773366888545,
+      "mean_near_proposal_iou": 0.7344148813521469
+    }
+  ],
+  "selected_refiner": {
+    "model": "extra_trees",
+    "strength": "full",
+    "images": 80,
+    "proposal_coverage_iou_0_5": 76,
+    "proposal_coverage_iou_0_7": 67,
+    "mean_best_iou": 0.7872773366888545,
+    "mean_near_proposal_iou": 0.7344148813521469
+  },
+  "selection_rule": "Maximize mean best per-image IoU in grouped training cross-validation, then IoU>=.7 coverage, then mean near-proposal IoU."
+}

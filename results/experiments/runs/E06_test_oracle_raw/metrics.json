@@ -1,0 +1,13 @@
+{
+  "run_id": "E06_test_oracle_raw",
+  "stage": "oracle_ocr",
+  "split": "test",
+  "task": "ground_truth_crop_ocr",
+  "prep": "raw_p04",
+  "images": 40,
+  "ocr_only_exact": 29,
+  "ocr_only_accuracy": 0.725,
+  "mean_char_similarity": 0.933779775,
+  "mean_seconds": 0.015601425000000002,
+  "median_seconds": 0.014587
+}

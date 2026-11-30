@@ -1,0 +1,11 @@
+{
+  "images": 30,
+  "failed_selected_predictions": 6,
+  "lost_exact_candidate_in_selection": 1,
+  "no_exact_candidate": 5,
+  "no_valid_localization_candidate": 1,
+  "localized_text_wrong": 5,
+  "ground_truth_crop_ocr_correct_on_no_exact_candidate": 1,
+  "ground_truth_crop_ocr_wrong_on_no_exact_candidate": 4,
+  "note": "Post-selection development diagnostics; prior test and reserve untouched."
+}

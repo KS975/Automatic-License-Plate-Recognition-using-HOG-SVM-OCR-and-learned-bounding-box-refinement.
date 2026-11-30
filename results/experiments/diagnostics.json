@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "images": 40,
+    "exact": 16,
+    "localized": 35,
+    "top8_covered": 39,
+    "correct": 16,
+    "localized_wrong_text": 19,
+    "proposal_present_but_wrong_selection": 4,
+    "no_matched_proposal": 1,
+    "failures_where_annotated_crop_ocr_succeeded": 15,
+    "pipeline_failures": 24,
+    "median_selected_iou": 0.6185309999999999,
+    "mean_selected_iou": 0.59211515,
+    "mean_best_proposal_iou": 0.65705555,
+    "exact_match_wilson95": [
+      0.2634832568429192,
+      0.5540410633965381
+    ],
+    "localization_wilson95": [
+      0.738878801611489,
+      0.945404997490546
+    ]
+  },
+  "selected": {
+    "images": 40,
+    "exact": 13,
+    "localized": 26,
+    "top8_covered": 37,
+    "correct": 13,
+    "localized_wrong_text": 13,
+    "proposal_present_but_wrong_selection": 11,
+    "no_matched_proposal": 3,
+    "failures_where_annotated_crop_ocr_succeeded": 17,
+    "pipeline_failures": 27,
+    "median_selected_iou": 0.5402825,
+    "mean_selected_iou": 0.50349285,
+    "mean_best_proposal_iou": 0.67062485,
+    "exact_match_wilson95": [
+      0.200845022317827,
+      0.47982253810122333
+    ],
+    "localization_wilson95": [
+      0.49505880837257693,
+      0.7786547112682372
+    ]
+  },
+  "paired_localization": {
+    "both_localized": 25,
+    "gained_localization": 1,
+    "lost_localization": 10,
+    "neither_localized": 4
+  },
+  "oracle_exact": 29,
+  "note": "Descriptive post-test diagnostics only; no changes to the validation-selected model. Wilson intervals assume independent samples and are indicative given the limited dataset."
+}

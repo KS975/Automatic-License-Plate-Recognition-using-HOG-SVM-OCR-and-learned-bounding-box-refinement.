@@ -1,0 +1,15 @@
+Offline guard verified: IPv4 socket creation denied; no outbound inference traffic allowed.
+[2026-11-29T16:11:59-08:00] Start candidate ranker experiment. Preserve all earlier results and leave the reserve unpredicted.
+[2026-11-29T16:11:59-08:00] Validation original candidate oracle: 20/30 achievable if exact candidates were always selected. The 15 label-disjoint reserve images remain untouched by inference.
+[2026-11-29T16:11:59-08:00] Generating candidate-level ranker training examples from 80 images not used to fit the saved 40-image detector.
+Generated 20/80 training images
+Generated 40/80 training images
+Generated 60/80 training images
+Generated 80/80 training images
+[2026-11-29T16:12:16-08:00] Training rankers on 635 candidate boxes; 108 correct localizations and 44 exact-match candidates.
+[2026-11-29T16:12:16-08:00] original_manual: validation localization 21/30, exact 14/30, character similarity 0.762.
+[2026-11-29T16:12:16-08:00] exact_logistic: validation localization 25/30, exact 19/30, character similarity 0.829.
+[2026-11-29T16:12:16-08:00] two_stage_logistic: validation localization 23/30, exact 18/30, character similarity 0.782.
+[2026-11-29T16:12:16-08:00] pairwise_logistic: validation localization 22/30, exact 15/30, character similarity 0.730.
+[2026-11-29T16:12:16-08:00] shallow_boosted_ranker: validation localization 25/30, exact 19/30, character similarity 0.801.
+[2026-11-29T16:12:16-08:00] Validation winner: exact_logistic; 19/30 exact. No new test/reserve predictions performed.

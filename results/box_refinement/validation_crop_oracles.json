@@ -1,0 +1,44 @@
+[
+  {
+    "mode": "original",
+    "images": 30,
+    "oracle_exact": 20,
+    "oracle_localized": 27,
+    "mean_best_iou": 0.6766297826916156
+  },
+  {
+    "mode": "soft",
+    "images": 30,
+    "oracle_exact": 21,
+    "oracle_localized": 29,
+    "mean_best_iou": 0.7711052947733864
+  },
+  {
+    "mode": "full",
+    "images": 30,
+    "oracle_exact": 23,
+    "oracle_localized": 29,
+    "mean_best_iou": 0.8104627026040363
+  },
+  {
+    "mode": "union_soft",
+    "images": 30,
+    "oracle_exact": 22,
+    "oracle_localized": 29,
+    "mean_best_iou": 0.7738194387166571
+  },
+  {
+    "mode": "union_full",
+    "images": 30,
+    "oracle_exact": 25,
+    "oracle_localized": 29,
+    "mean_best_iou": 0.816436339614491
+  },
+  {
+    "mode": "union_both",
+    "images": 30,
+    "oracle_exact": 25,
+    "oracle_localized": 29,
+    "mean_best_iou": 0.8237099162716492
+  }
+]

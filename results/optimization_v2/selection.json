@@ -1,0 +1,25 @@
+{
+  "selected_for_validation": {
+    "ranker": "exact_logistic",
+    "images": 30,
+    "localized": 25,
+    "exact": 19,
+    "localization_accuracy": 0.8333333333333334,
+    "exact_accuracy": 0.6333333333333333,
+    "mean_char_similarity": 0.8293650793650794,
+    "mean_ranking_seconds": 0.00018215103332295258
+  },
+  "baseline": {
+    "ranker": "original_manual",
+    "images": 30,
+    "localized": 21,
+    "exact": 14,
+    "localization_accuracy": 0.7,
+    "exact_accuracy": 0.4666666666666667,
+    "mean_char_similarity": 0.761904761904762,
+    "mean_ranking_seconds": 5.909266671248285e-06
+  },
+  "selection_rule": "Maximize validation exact count, then localization count, then character similarity; keep manual score if completely tied.",
+  "ranker_training": "80 extra training images unseen by original detector",
+  "test_status": "No new test inference; reserve untouched."
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-11-29T15:30:18-08:00",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu_only": true,
+  "opencv_threads": 2,
+  "onnxruntime_intra_threads": 2,
+  "onnxruntime_inter_threads": 1,
+  "versions": {
+    "numpy": "2.3.5",
+    "opencv-python-headless": "4.14.0.94",
+    "scikit-learn": "1.8.0",
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.32.0",
+    "matplotlib": "3.10.8"
+  },
+  "recognizer": "RapidOCR PP-OCRv6 small",
+  "recognizer_sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+  "dataset_manifest_sha256": "0446df749ed89b42a0f890de6b3173c43356e8269513c6edf41655b8db587589",
+  "git_commit_at_start": "2d271cadb269025433db83936a07119624e6cf06"
+}

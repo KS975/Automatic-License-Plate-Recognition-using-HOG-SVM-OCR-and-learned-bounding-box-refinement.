@@ -1,0 +1,12 @@
+{
+  "configuration": "union_both_boosted",
+  "images": 30,
+  "localized": 29,
+  "exact": 24,
+  "localization_accuracy": 0.9666666666666667,
+  "exact_accuracy": 0.8,
+  "mean_selected_iou": 0.7415639940643408,
+  "mean_char_similarity": 0.919047619047619,
+  "text_only_exact": 24,
+  "selected_refined_count": 26
+}

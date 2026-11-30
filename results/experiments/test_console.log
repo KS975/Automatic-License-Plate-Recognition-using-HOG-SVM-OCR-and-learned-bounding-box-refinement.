@@ -1,0 +1,17 @@
+Offline guard verified: IPv4 socket creation denied; no outbound inference traffic allowed.
+[2026-11-29T15:36:26-08:00] Begin held-out test of the saved baseline and locked configuration on the same 40 new images.
+[2026-11-29T15:36:26-08:00] Evaluating test__saved40_C0.1__raw_p04__h0.3 (40 images).
+  test__saved40_C0.1__raw_p04__h0.3: 10/40 images
+  test__saved40_C0.1__raw_p04__h0.3: 20/40 images
+  test__saved40_C0.1__raw_p04__h0.3: 30/40 images
+  test__saved40_C0.1__raw_p04__h0.3: 40/40 images
+[2026-11-29T15:36:35-08:00] E05_test_baseline: localization 35/40; exact 16/40; top-8 coverage 39/40; mean similarity 0.853; 0.222s/image.
+[2026-11-29T15:36:35-08:00] Evaluating test__train120_C1__raw_p04__h0.3 (40 images).
+  test__train120_C1__raw_p04__h0.3: 10/40 images
+  test__train120_C1__raw_p04__h0.3: 20/40 images
+  test__train120_C1__raw_p04__h0.3: 30/40 images
+  test__train120_C1__raw_p04__h0.3: 40/40 images
+[2026-11-29T15:36:44-08:00] E05_test_selected: localization 26/40; exact 13/40; top-8 coverage 37/40; mean similarity 0.799; 0.221s/image.
+[2026-11-29T15:36:44-08:00] Evaluating OCR on annotated (ground-truth) boxes: test, raw_p04.
+[2026-11-29T15:36:45-08:00] E06_test_oracle_raw: OCR exact 29/40; mean similarity 0.934.
+[2026-11-29T15:36:45-08:00] Test complete. New exact-match successes: 4; regressions: 7. Errors: {'localized_wrong_text': 13, 'proposal_present_but_wrong_selection': 11, 'no_matched_proposal': 3}. Settings remain locked.

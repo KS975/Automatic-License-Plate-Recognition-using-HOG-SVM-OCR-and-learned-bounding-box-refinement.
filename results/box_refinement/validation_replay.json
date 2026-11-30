@@ -1,0 +1,24 @@
+{
+  "selected_config": "union_both_boosted",
+  "v2": {
+    "images": 30,
+    "localized": 25,
+    "exact": 19,
+    "mean_iou": 0.6163374342674522,
+    "mean_char_similarity": 0.8293650793650794,
+    "mean_seconds": 0.2564176804000037,
+    "median_seconds": 0.2462002060000259
+  },
+  "v3": {
+    "images": 30,
+    "localized": 29,
+    "exact": 24,
+    "mean_iou": 0.7415639940643408,
+    "mean_char_similarity": 0.919047619047619,
+    "mean_seconds": 0.555330809633322,
+    "median_seconds": 0.5418123649999984
+  },
+  "selected_matches_cached": 30,
+  "images": 30,
+  "note": "Fresh development validation replay only, not a held-out evaluation. CPU times exclude image loading and recognizer initialization."
+}

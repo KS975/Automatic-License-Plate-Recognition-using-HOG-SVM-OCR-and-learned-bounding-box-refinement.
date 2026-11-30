@@ -1,0 +1,77 @@
+# Experiment progress log
+
+- [2026-11-29 Pacific time] Preserved the previous 60-image prototype, trained detector, and measured results in Git.
+- [2026-11-29 Pacific time] Pinned the benchmark and downloaded all 222 image/annotation pairs; all decoded and had valid annotations.
+- [2026-11-29 Pacific time] The first image-only split had no byte-identical image groups crossing partitions, but its label audit found three train/test, two train/validation, and one validation/historical-test groups with matching normalized text. This could overstate generalization. Before any new training or inference, refined the split using normalized labels to keep active partitions disjoint. The first and corrected audits are both retained. The 22 unused reserve images may share labels with active partitions and are never used in experiments.
+- [2026-11-29 Pacific time] Built the expanded CPU environment; the packaged pretrained RapidOCR recognizer successfully read a synthetic test crop.
+- [2026-11-29T15:30:18-08:00] Start validation. The new held-out test images will not be used to choose settings.
+- [2026-11-29T15:30:18-08:00] Extracting positive and negative HOG patches from 120 training images; subsets are nested.
+- [2026-11-29T15:30:19-08:00] Trained train40_C0.1: 120 positive / 480 negative, 0.02 s, 0 warnings.
+- [2026-11-29T15:30:19-08:00] Trained train80_C0.1: 240 positive / 960 negative, 0.03 s, 0 warnings.
+- [2026-11-29T15:30:19-08:00] Trained train120_C0.1: 360 positive / 1440 negative, 0.06 s, 0 warnings.
+- [2026-11-29T15:30:19-08:00] Trained train120_C0.01: 360 positive / 1440 negative, 0.05 s, 0 warnings.
+- [2026-11-29T15:30:19-08:00] Trained train120_C1: 360 positive / 1440 negative, 0.06 s, 0 warnings.
+- [2026-11-29T15:30:19-08:00] Evaluating historical_test__saved40_C0.1__raw_p04__h0.3 (10 images).
+- [2026-11-29T15:30:21-08:00] E00_historical_test_recheck: localization 8/10; exact 3/10; top-8 coverage 8/10; mean similarity 0.631; 0.221s/image.
+- [2026-11-29T15:30:21-08:00] Evaluating validation__saved40_C0.1__raw_p04__h0.3 (30 images).
+- [2026-11-29T15:30:28-08:00] E01_1_saved40_C0.1: localization 21/30; exact 14/30; top-8 coverage 27/30; mean similarity 0.762; 0.215s/image.
+- [2026-11-29T15:30:28-08:00] Evaluating validation__train40_C0.1__raw_p04__h0.3 (30 images).
+- [2026-11-29 Pacific time] The initial validation process was interrupted by a runtime network review concerning possible telemetry traffic. Partial observations are preserved in `results/interrupted_initial_run/`. To allow local-only inference, disabled ONNX Runtime telemetry, required the bundled recognizer file explicitly, and added a Linux syscall filter that denies creation and transmission of network sockets. Restarted all validation comparisons in the corrected local environment.
+- [2026-11-29T15:33:08-08:00] Start validation. The new held-out test images will not be used to choose settings.
+- [2026-11-29T15:33:08-08:00] Extracting positive and negative HOG patches from 120 training images; subsets are nested.
+- [2026-11-29T15:33:09-08:00] Trained train40_C0.1: 120 positive / 480 negative, 0.02 s, 0 warnings.
+- [2026-11-29T15:33:09-08:00] Trained train80_C0.1: 240 positive / 960 negative, 0.03 s, 0 warnings.
+- [2026-11-29T15:33:09-08:00] Trained train120_C0.1: 360 positive / 1440 negative, 0.09 s, 0 warnings.
+- [2026-11-29T15:33:09-08:00] Trained train120_C0.01: 360 positive / 1440 negative, 0.05 s, 0 warnings.
+- [2026-11-29T15:33:09-08:00] Trained train120_C1: 360 positive / 1440 negative, 0.06 s, 0 warnings.
+- [2026-11-29T15:33:09-08:00] Evaluating historical_test__saved40_C0.1__raw_p04__h0.3 (10 images).
+- [2026-11-29T15:33:11-08:00] E00_historical_test_recheck: localization 8/10; exact 3/10; top-8 coverage 8/10; mean similarity 0.631; 0.219s/image.
+- [2026-11-29T15:33:11-08:00] Evaluating validation__saved40_C0.1__raw_p04__h0.3 (30 images).
+- [2026-11-29T15:33:18-08:00] E01_1_saved40_C0.1: localization 21/30; exact 14/30; top-8 coverage 27/30; mean similarity 0.762; 0.215s/image.
+- [2026-11-29T15:33:18-08:00] Evaluating validation__train40_C0.1__raw_p04__h0.3 (30 images).
+- [2026-11-29T15:33:24-08:00] E01_2_train40_C0.1: localization 21/30; exact 14/30; top-8 coverage 27/30; mean similarity 0.762; 0.213s/image.
+- [2026-11-29T15:33:24-08:00] Evaluating validation__train80_C0.1__raw_p04__h0.3 (30 images).
+- [2026-11-29T15:33:32-08:00] E01_3_train80_C0.1: localization 21/30; exact 12/30; top-8 coverage 28/30; mean similarity 0.759; 0.251s/image.
+- [2026-11-29T15:33:32-08:00] Evaluating validation__train120_C0.1__raw_p04__h0.3 (30 images).
+- [2026-11-29T15:33:40-08:00] E01_4_train120_C0.1: localization 20/30; exact 14/30; top-8 coverage 28/30; mean similarity 0.716; 0.254s/image.
+- [2026-11-29T15:33:40-08:00] Evaluating validation__train120_C0.01__raw_p04__h0.3 (30 images).
+- [2026-11-29T15:33:47-08:00] E01_5_train120_C0.01: localization 20/30; exact 14/30; top-8 coverage 28/30; mean similarity 0.792; 0.248s/image.
+- [2026-11-29T15:33:47-08:00] Evaluating validation__train120_C1__raw_p04__h0.3 (30 images).
+- [2026-11-29T15:33:54-08:00] E01_6_train120_C1: localization 23/30; exact 14/30; top-8 coverage 28/30; mean similarity 0.740; 0.216s/image.
+- [2026-11-29T15:33:54-08:00] Selected detector for OCR/ranking experiments: train120_C1 (validation run E01_6_train120_C1).
+- [2026-11-29T15:33:54-08:00] Evaluating OCR on annotated (ground-truth) boxes: validation, raw_p04.
+- [2026-11-29T15:33:54-08:00] E02_val_raw_p04: OCR exact 22/30; mean similarity 0.881.
+- [2026-11-29T15:33:54-08:00] Evaluating OCR on annotated (ground-truth) boxes: validation, raw_p12.
+- [2026-11-29T15:33:55-08:00] E02_val_raw_p12: OCR exact 17/30; mean similarity 0.854.
+- [2026-11-29T15:33:55-08:00] Evaluating OCR on annotated (ground-truth) boxes: validation, clahe_p04.
+- [2026-11-29T15:33:55-08:00] E02_val_clahe_p04: OCR exact 16/30; mean similarity 0.829.
+- [2026-11-29T15:33:55-08:00] Evaluating OCR on annotated (ground-truth) boxes: validation, otsu_p04.
+- [2026-11-29T15:33:56-08:00] E02_val_otsu_p04: OCR exact 11/30; mean similarity 0.808.
+- [2026-11-29T15:33:56-08:00] Reusing measured proposals and recognizer outputs for validation__train120_C1__raw_p04__h0.3.
+- [2026-11-29T15:33:56-08:00] E03_raw_p04_original: localization 23/30; exact 14/30; top-8 coverage 28/30; mean similarity 0.740; 0.216s/image.
+- [2026-11-29T15:33:56-08:00] E03_raw_p04_detector_only: localization 16/30; exact 12/30; top-8 coverage 28/30; mean similarity 0.586; 0.216s/image.
+- [2026-11-29T15:33:56-08:00] E03_raw_p04_ocr_heavy: localization 22/30; exact 13/30; top-8 coverage 28/30; mean similarity 0.706; 0.216s/image.
+- [2026-11-29T15:33:56-08:00] Evaluating validation__train120_C1__raw_p12__h0.3 (30 images).
+- [2026-11-29T15:34:02-08:00] E03_raw_p12_original: localization 19/30; exact 5/30; top-8 coverage 28/30; mean similarity 0.654; 0.215s/image.
+- [2026-11-29T15:34:02-08:00] E03_raw_p12_detector_only: localization 16/30; exact 5/30; top-8 coverage 28/30; mean similarity 0.557; 0.215s/image.
+- [2026-11-29T15:34:02-08:00] E03_raw_p12_ocr_heavy: localization 19/30; exact 6/30; top-8 coverage 28/30; mean similarity 0.645; 0.215s/image.
+- [2026-11-29T15:34:02-08:00] Evaluating validation__train120_C1__clahe_p04__h0.3 (30 images).
+- [2026-11-29T15:34:09-08:00] E03_clahe_p04_original: localization 21/30; exact 10/30; top-8 coverage 28/30; mean similarity 0.633; 0.218s/image.
+- [2026-11-29T15:34:09-08:00] E03_clahe_p04_detector_only: localization 16/30; exact 9/30; top-8 coverage 28/30; mean similarity 0.545; 0.218s/image.
+- [2026-11-29T15:34:09-08:00] E03_clahe_p04_ocr_heavy: localization 21/30; exact 10/30; top-8 coverage 28/30; mean similarity 0.619; 0.218s/image.
+- [2026-11-29T15:34:09-08:00] Evaluating validation__train120_C1__otsu_p04__h0.3 (30 images).
+- [2026-11-29T15:34:16-08:00] E03_otsu_p04_original: localization 21/30; exact 5/30; top-8 coverage 28/30; mean similarity 0.569; 0.224s/image.
+- [2026-11-29T15:34:16-08:00] E03_otsu_p04_detector_only: localization 16/30; exact 3/30; top-8 coverage 28/30; mean similarity 0.483; 0.224s/image.
+- [2026-11-29T15:34:16-08:00] E03_otsu_p04_ocr_heavy: localization 19/30; exact 5/30; top-8 coverage 28/30; mean similarity 0.574; 0.224s/image.
+- [2026-11-29T15:34:16-08:00] Evaluating validation__train120_C1__raw_p04__h0 (30 images).
+- [2026-11-29T15:34:23-08:00] E04_relaxed_threshold: localization 23/30; exact 14/30; top-8 coverage 28/30; mean similarity 0.740; 0.233s/image.
+- [2026-11-29T15:34:23-08:00] Validation configuration LOCKED: {"model": "train120_C1", "train_images": 120, "C": 1.0, "prep": "raw_p04", "threshold": 0.3, "ranking": "original"}; chosen from E01_6_train120_C1. No new-test prediction has been made.
+- [2026-11-29T15:36:26-08:00] Begin held-out test of the saved baseline and locked configuration on the same 40 new images.
+- [2026-11-29T15:36:26-08:00] Evaluating test__saved40_C0.1__raw_p04__h0.3 (40 images).
+- [2026-11-29T15:36:35-08:00] E05_test_baseline: localization 35/40; exact 16/40; top-8 coverage 39/40; mean similarity 0.853; 0.222s/image.
+- [2026-11-29T15:36:35-08:00] Evaluating test__train120_C1__raw_p04__h0.3 (40 images).
+- [2026-11-29T15:36:44-08:00] E05_test_selected: localization 26/40; exact 13/40; top-8 coverage 37/40; mean similarity 0.799; 0.221s/image.
+- [2026-11-29T15:36:44-08:00] Evaluating OCR on annotated (ground-truth) boxes: test, raw_p04.
+- [2026-11-29T15:36:45-08:00] E06_test_oracle_raw: OCR exact 29/40; mean similarity 0.934.
+- [2026-11-29T15:36:45-08:00] Test complete. New exact-match successes: 4; regressions: 7. Errors: {'localized_wrong_text': 13, 'proposal_present_but_wrong_selection': 11, 'no_matched_proposal': 3}. Settings remain locked.
+- [2026-11-29 Pacific time] Post-test diagnostics complete. The 120-image validation-selected configuration underperformed the original 40-image baseline on the fresh 40 images. Preserved the locked configuration and both results. Annotated-crop OCR was 29/40; analysis identifies candidate ranking as a principal source of lost localization. Generated five figures, a measured-results notebook, and a descriptive observations report.

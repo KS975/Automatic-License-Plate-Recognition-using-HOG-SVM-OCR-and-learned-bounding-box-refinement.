@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "images": 40,
+    "localized": 35,
+    "exact": 16,
+    "mean_similarity": 0.8526785714285715,
+    "matched_but_not_exact": 19,
+    "proposal_exists_but_missed": 4,
+    "no_matching_proposal": 1,
+    "exact_candidate_not_chosen": 7
+  },
+  "selected_ranker": {
+    "images": 40,
+    "localized": 33,
+    "exact": 20,
+    "mean_similarity": 0.880952380952381,
+    "matched_but_not_exact": 13,
+    "proposal_exists_but_missed": 6,
+    "no_matching_proposal": 1,
+    "exact_candidate_not_chosen": 3
+  },
+  "paired_exact_match": {
+    "both_exact": 16,
+    "improved": 4,
+    "regressed": 0,
+    "both_incorrect": 20
+  },
+  "gt_crop_ocr_successes": 29,
+  "gt_crop_correct_when_no_exact_proposal": 9,
+  "no_exact_proposal_even_with_gt_crop_failure": 8,
+  "note": "Previously examined 40-image test; retrospective diagnostic only, not a fresh test. No model or setting changes based on these results."
+}

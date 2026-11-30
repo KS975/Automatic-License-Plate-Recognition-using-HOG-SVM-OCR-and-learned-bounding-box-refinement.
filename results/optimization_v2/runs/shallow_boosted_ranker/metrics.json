@@ -1,0 +1,10 @@
+{
+  "ranker": "shallow_boosted_ranker",
+  "images": 30,
+  "localized": 25,
+  "exact": 19,
+  "localization_accuracy": 0.8333333333333334,
+  "exact_accuracy": 0.6333333333333333,
+  "mean_char_similarity": 0.8007936507936508,
+  "mean_ranking_seconds": 0.0005181613999904281
+}

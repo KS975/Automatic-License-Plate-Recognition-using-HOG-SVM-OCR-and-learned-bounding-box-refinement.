@@ -1,0 +1,86 @@
+[
+  {
+    "configuration": "v2_original",
+    "images": 30,
+    "localized": 25,
+    "exact": 19,
+    "localization_accuracy": 0.8333333333333334,
+    "exact_accuracy": 0.6333333333333333,
+    "mean_selected_iou": 0.6163374342674522,
+    "mean_char_similarity": 0.8293650793650794,
+    "text_only_exact": 19,
+    "selected_refined_count": 0
+  },
+  {
+    "configuration": "v2_soft",
+    "images": 30,
+    "localized": 27,
+    "exact": 19,
+    "localization_accuracy": 0.9,
+    "exact_accuracy": 0.6333333333333333,
+    "mean_selected_iou": 0.6926627824942452,
+    "mean_char_similarity": 0.834920634920635,
+    "text_only_exact": 19,
+    "selected_refined_count": 30
+  },
+  {
+    "configuration": "v2_full",
+    "images": 30,
+    "localized": 28,
+    "exact": 21,
+    "localization_accuracy": 0.9333333333333333,
+    "exact_accuracy": 0.7,
+    "mean_selected_iou": 0.7519708442351164,
+    "mean_char_similarity": 0.8896825396825397,
+    "text_only_exact": 21,
+    "selected_refined_count": 30
+  },
+  {
+    "configuration": "v2_max_across_crops",
+    "images": 30,
+    "localized": 27,
+    "exact": 22,
+    "localization_accuracy": 0.9,
+    "exact_accuracy": 0.7333333333333333,
+    "mean_selected_iou": 0.7278893841725977,
+    "mean_char_similarity": 0.8984126984126986,
+    "text_only_exact": 22,
+    "selected_refined_count": 26
+  },
+  {
+    "configuration": "union_best_logistic",
+    "images": 30,
+    "localized": 28,
+    "exact": 23,
+    "localization_accuracy": 0.9333333333333333,
+    "exact_accuracy": 0.7666666666666667,
+    "mean_selected_iou": 0.7658160950746705,
+    "mean_char_similarity": 0.9277777777777778,
+    "text_only_exact": 23,
+    "selected_refined_count": 27
+  },
+  {
+    "configuration": "union_both_logistic",
+    "images": 30,
+    "localized": 26,
+    "exact": 21,
+    "localization_accuracy": 0.8666666666666667,
+    "exact_accuracy": 0.7,
+    "mean_selected_iou": 0.6899636407100053,
+    "mean_char_similarity": 0.8388888888888889,
+    "text_only_exact": 21,
+    "selected_refined_count": 28
+  },
+  {
+    "configuration": "union_both_boosted",
+    "images": 30,
+    "localized": 29,
+    "exact": 24,
+    "localization_accuracy": 0.9666666666666667,
+    "exact_accuracy": 0.8,
+    "mean_selected_iou": 0.7415639940643408,
+    "mean_char_similarity": 0.919047619047619,
+    "text_only_exact": 24,
+    "selected_refined_count": 26
+  }
+]

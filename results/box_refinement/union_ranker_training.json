@@ -1,0 +1,20 @@
+{
+  "union_best_logistic": {
+    "mode": "union_full",
+    "kind": "logistic",
+    "training_candidates": 1270,
+    "exact_candidates": 145
+  },
+  "union_both_logistic": {
+    "mode": "union_both",
+    "kind": "logistic",
+    "training_candidates": 1905,
+    "exact_candidates": 227
+  },
+  "union_both_boosted": {
+    "mode": "union_both",
+    "kind": "boosted",
+    "training_candidates": 1905,
+    "exact_candidates": 227
+  }
+}

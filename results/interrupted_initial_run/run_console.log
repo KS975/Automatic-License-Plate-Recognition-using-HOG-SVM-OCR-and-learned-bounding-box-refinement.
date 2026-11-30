@@ -1,0 +1,18 @@
+[2026-11-29T15:30:18-08:00] Start validation. The new held-out test images will not be used to choose settings.
+[2026-11-29T15:30:18-08:00] Extracting positive and negative HOG patches from 120 training images; subsets are nested.
+[2026-11-29T15:30:19-08:00] Trained train40_C0.1: 120 positive / 480 negative, 0.02 s, 0 warnings.
+[2026-11-29T15:30:19-08:00] Trained train80_C0.1: 240 positive / 960 negative, 0.03 s, 0 warnings.
+[2026-11-29T15:30:19-08:00] Trained train120_C0.1: 360 positive / 1440 negative, 0.06 s, 0 warnings.
+[2026-11-29T15:30:19-08:00] Trained train120_C0.01: 360 positive / 1440 negative, 0.05 s, 0 warnings.
+[2026-11-29T15:30:19-08:00] Trained train120_C1: 360 positive / 1440 negative, 0.06 s, 0 warnings.
+[2026-11-29T15:30:19-08:00] Evaluating historical_test__saved40_C0.1__raw_p04__h0.3 (10 images).
+  historical_test__saved40_C0.1__raw_p04__h0.3: 10/10 images
+[2026-11-29T15:30:21-08:00] E00_historical_test_recheck: localization 8/10; exact 3/10; top-8 coverage 8/10; mean similarity 0.631; 0.221s/image.
+[2026-11-29T15:30:21-08:00] Evaluating validation__saved40_C0.1__raw_p04__h0.3 (30 images).
+  validation__saved40_C0.1__raw_p04__h0.3: 10/30 images
+  validation__saved40_C0.1__raw_p04__h0.3: 20/30 images
+  validation__saved40_C0.1__raw_p04__h0.3: 30/30 images
+[2026-11-29T15:30:28-08:00] E01_1_saved40_C0.1: localization 21/30; exact 14/30; top-8 coverage 27/30; mean similarity 0.762; 0.215s/image.
+[2026-11-29T15:30:28-08:00] Evaluating validation__train40_C0.1__raw_p04__h0.3 (30 images).
+  validation__train40_C0.1__raw_p04__h0.3: 10/30 images
+  validation__train40_C0.1__raw_p04__h0.3: 20/30 images

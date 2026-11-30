@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "images": 30,
+    "localized": 21,
+    "exact": 14,
+    "mean_similarity": 0.761904761904762,
+    "matched_but_not_exact": 7,
+    "proposal_exists_but_missed": 6,
+    "no_matching_proposal": 3,
+    "exact_candidate_not_chosen": 6
+  },
+  "selected_ranker": {
+    "images": 30,
+    "localized": 25,
+    "exact": 19,
+    "mean_similarity": 0.8293650793650794,
+    "matched_but_not_exact": 6,
+    "proposal_exists_but_missed": 2,
+    "no_matching_proposal": 3,
+    "exact_candidate_not_chosen": 1
+  },
+  "paired_exact_match": {
+    "both_exact": 14,
+    "improved": 5,
+    "regressed": 0,
+    "both_incorrect": 11
+  },
+  "gt_crop_ocr_successes": 22,
+  "gt_crop_correct_when_no_exact_proposal": 5,
+  "no_exact_proposal_even_with_gt_crop_failure": 5,
+  "note": "Validation used for development; not independent."
+}

@@ -1,0 +1,6 @@
+model,training_images,C,positive_patches,negative_patches,fit_seconds,iterations,warnings,max_abs_weight_difference_from_saved,abs_bias_difference_from_saved
+train40_C0.1,40,0.1,120,480,0.01967232799984231,77,[],7.386206535286988e-09,6.13681716554737e-09
+train80_C0.1,80,0.1,240,960,0.03192429799992169,7,[],,
+train120_C0.1,120,0.1,360,1440,0.09247445300002255,7,[],,
+train120_C0.01,120,0.01,360,1440,0.054686406999962855,6,[],,
+train120_C1,120,1.0,360,1440,0.06183130500016887,10,[],,

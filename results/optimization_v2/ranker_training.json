@@ -1,0 +1,30 @@
+{
+  "images": 80,
+  "candidates": 635,
+  "localized_candidates": 108,
+  "exact_candidates": 44,
+  "images_with_any_exact_candidate": 44,
+  "features": [
+    "detector_margin",
+    "ocr_confidence",
+    "text_length",
+    "length_in_5_8",
+    "digits_fraction",
+    "distance_to_7",
+    "detector_gap",
+    "ocr_gap",
+    "detector_rank",
+    "ocr_rank",
+    "log_relative_area",
+    "width_fraction",
+    "height_fraction",
+    "center_x",
+    "center_y",
+    "number_of_proposals",
+    "same_text_support",
+    "near_text_support",
+    "same_text_overlap_support"
+  ],
+  "pairwise_training_pairs": 685,
+  "pairwise_groups": 71
+}

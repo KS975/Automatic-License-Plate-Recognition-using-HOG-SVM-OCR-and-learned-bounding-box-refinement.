@@ -1,0 +1,61 @@
+Offline guard verified: IPv4 socket creation denied; no outbound inference traffic allowed.
+[2026-11-29T16:34:43-08:00] Start box refinement. Fit on the same 80 extra training images; grouped out-of-fold corrections for new ranker fitting. Validation only; prior test and fresh reserve remain untouched.
+[2026-11-29T16:34:44-08:00] Collected regression samples for 20/80 training images.
+[2026-11-29T16:34:44-08:00] Collected regression samples for 40/80 training images.
+[2026-11-29T16:34:45-08:00] Collected regression samples for 60/80 training images.
+[2026-11-29T16:34:45-08:00] Collected regression samples for 80/80 training images.
+  Geometry fold 1/5, median: 0.00s
+  Geometry fold 1/5, ridge_compact: 0.07s
+  Geometry fold 1/5, ridge_hog: 0.18s
+  Geometry fold 1/5, extra_trees: 1.51s
+  Geometry fold 2/5, median: 0.00s
+  Geometry fold 2/5, ridge_compact: 0.07s
+  Geometry fold 2/5, ridge_hog: 0.14s
+  Geometry fold 2/5, extra_trees: 1.38s
+  Geometry fold 3/5, median: 0.00s
+  Geometry fold 3/5, ridge_compact: 0.06s
+  Geometry fold 3/5, ridge_hog: 0.13s
+  Geometry fold 3/5, extra_trees: 1.36s
+  Geometry fold 4/5, median: 0.00s
+  Geometry fold 4/5, ridge_compact: 0.06s
+  Geometry fold 4/5, ridge_hog: 0.18s
+  Geometry fold 4/5, extra_trees: 1.46s
+  Geometry fold 5/5, median: 0.00s
+  Geometry fold 5/5, ridge_compact: 0.06s
+  Geometry fold 5/5, ridge_hog: 0.12s
+  Geometry fold 5/5, extra_trees: 1.35s
+[2026-11-29T16:34:53-08:00] Training OOF geometry original/identity: mean best IoU=0.633; proposals IoU>=.7 30/80.
+[2026-11-29T16:34:53-08:00] Training OOF geometry median/soft: mean best IoU=0.627; proposals IoU>=.7 27/80.
+[2026-11-29T16:34:53-08:00] Training OOF geometry median/full: mean best IoU=0.622; proposals IoU>=.7 24/80.
+[2026-11-29T16:34:53-08:00] Training OOF geometry ridge_compact/soft: mean best IoU=0.755; proposals IoU>=.7 64/80.
+[2026-11-29T16:34:53-08:00] Training OOF geometry ridge_compact/full: mean best IoU=0.766; proposals IoU>=.7 62/80.
+[2026-11-29T16:34:53-08:00] Training OOF geometry ridge_hog/soft: mean best IoU=0.765; proposals IoU>=.7 65/80.
+[2026-11-29T16:34:53-08:00] Training OOF geometry ridge_hog/full: mean best IoU=0.771; proposals IoU>=.7 64/80.
+[2026-11-29T16:34:53-08:00] Training OOF geometry extra_trees/soft: mean best IoU=0.737; proposals IoU>=.7 56/80.
+[2026-11-29T16:34:53-08:00] Training OOF geometry extra_trees/full: mean best IoU=0.787; proposals IoU>=.7 67/80.
+[2026-11-29T16:34:55-08:00] Selected refiner using training-only OOF IoU: extra_trees, preferred strength=full.
+[2026-11-29T16:34:58-08:00] training_oof refined OCR 10/80 images.
+[2026-11-29T16:35:01-08:00] training_oof refined OCR 20/80 images.
+[2026-11-29T16:35:04-08:00] training_oof refined OCR 30/80 images.
+[2026-11-29T16:35:07-08:00] training_oof refined OCR 40/80 images.
+[2026-11-29T16:35:10-08:00] training_oof refined OCR 50/80 images.
+[2026-11-29T16:35:12-08:00] training_oof refined OCR 60/80 images.
+[2026-11-29T16:35:14-08:00] training_oof refined OCR 70/80 images.
+[2026-11-29T16:35:17-08:00] training_oof refined OCR 80/80 images.
+[2026-11-29T16:35:20-08:00] validation refined OCR 10/30 images.
+[2026-11-29T16:35:23-08:00] validation refined OCR 20/30 images.
+[2026-11-29T16:35:26-08:00] validation refined OCR 30/30 images.
+[2026-11-29T16:35:26-08:00] Validation oracle with original: exact candidate 20/30; localization 27/30.
+[2026-11-29T16:35:26-08:00] Validation oracle with soft: exact candidate 21/30; localization 29/30.
+[2026-11-29T16:35:26-08:00] Validation oracle with full: exact candidate 23/30; localization 29/30.
+[2026-11-29T16:35:26-08:00] Validation oracle with union_soft: exact candidate 22/30; localization 29/30.
+[2026-11-29T16:35:26-08:00] Validation oracle with union_full: exact candidate 25/30; localization 29/30.
+[2026-11-29T16:35:26-08:00] Validation oracle with union_both: exact candidate 25/30; localization 29/30.
+[2026-11-29T16:35:26-08:00] v2_original: validation exact 19/30, localized 25/30, mean IoU 0.616; selected refined boxes 0.
+[2026-11-29T16:35:26-08:00] v2_soft: validation exact 19/30, localized 27/30, mean IoU 0.693; selected refined boxes 30.
+[2026-11-29T16:35:26-08:00] v2_full: validation exact 21/30, localized 28/30, mean IoU 0.752; selected refined boxes 30.
+[2026-11-29T16:35:26-08:00] v2_max_across_crops: validation exact 22/30, localized 27/30, mean IoU 0.728; selected refined boxes 26.
+[2026-11-29T16:35:26-08:00] union_best_logistic: validation exact 23/30, localized 28/30, mean IoU 0.766; selected refined boxes 27.
+[2026-11-29T16:35:26-08:00] union_both_logistic: validation exact 21/30, localized 26/30, mean IoU 0.690; selected refined boxes 28.
+[2026-11-29T16:35:26-08:00] union_both_boosted: validation exact 24/30, localized 29/30, mean IoU 0.742; selected refined boxes 26.
+[2026-11-29T16:35:26-08:00] Locked on validation: union_both_boosted; exact 24/30; paired {'both_exact': 19, 'improved': 5, 'regressed': 0, 'both_incorrect': 6}. All unsuccessful configurations retained.

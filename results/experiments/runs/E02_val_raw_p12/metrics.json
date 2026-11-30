@@ -1,0 +1,13 @@
+{
+  "run_id": "E02_val_raw_p12",
+  "stage": "oracle_ocr",
+  "split": "validation",
+  "task": "ground_truth_crop_ocr",
+  "prep": "raw_p12",
+  "images": 30,
+  "ocr_only_exact": 17,
+  "ocr_only_accuracy": 0.5666666666666667,
+  "mean_char_similarity": 0.8539682333333334,
+  "mean_seconds": 0.013901466666666666,
+  "median_seconds": 0.0137495
+}

@@ -1,0 +1,10 @@
+{
+  "ranker": "two_stage_logistic",
+  "images": 30,
+  "localized": 23,
+  "exact": 18,
+  "localization_accuracy": 0.7666666666666667,
+  "exact_accuracy": 0.6,
+  "mean_char_similarity": 0.7817460317460317,
+  "mean_ranking_seconds": 0.00019141313333269258
+}

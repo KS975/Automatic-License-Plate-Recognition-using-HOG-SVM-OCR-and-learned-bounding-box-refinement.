@@ -1,0 +1,132 @@
+{
+  "test__saved40_C0.1__raw_p04__h0.3": {
+    "images": 40,
+    "any_localization": 39,
+    "any_exact": 23,
+    "manual_exact": 16,
+    "exact_selection_gap": 7,
+    "localized_but_no_exact_candidate": 16
+  },
+  "test__train120_C1__raw_p04__h0.3": {
+    "images": 40,
+    "any_localization": 37,
+    "any_exact": 24,
+    "manual_exact": 13,
+    "exact_selection_gap": 11,
+    "localized_but_no_exact_candidate": 13
+  },
+  "validation__saved40_C0.1__raw_p04__h0.3": {
+    "images": 30,
+    "any_localization": 27,
+    "any_exact": 20,
+    "manual_exact": 14,
+    "exact_selection_gap": 6,
+    "localized_but_no_exact_candidate": 7
+  },
+  "validation__train120_C0.01__raw_p04__h0.3": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 19,
+    "manual_exact": 14,
+    "exact_selection_gap": 5,
+    "localized_but_no_exact_candidate": 9
+  },
+  "validation__train120_C0.1__raw_p04__h0.3": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 20,
+    "manual_exact": 14,
+    "exact_selection_gap": 6,
+    "localized_but_no_exact_candidate": 8
+  },
+  "validation__train120_C1__clahe_p04__h0.3": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 13,
+    "manual_exact": 10,
+    "exact_selection_gap": 3,
+    "localized_but_no_exact_candidate": 15
+  },
+  "validation__train120_C1__otsu_p04__h0.3": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 9,
+    "manual_exact": 5,
+    "exact_selection_gap": 4,
+    "localized_but_no_exact_candidate": 19
+  },
+  "validation__train120_C1__raw_p04__h0.3": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 17,
+    "manual_exact": 14,
+    "exact_selection_gap": 3,
+    "localized_but_no_exact_candidate": 11
+  },
+  "validation__train120_C1__raw_p04__h0": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 17,
+    "manual_exact": 14,
+    "exact_selection_gap": 3,
+    "localized_but_no_exact_candidate": 11
+  },
+  "validation__train120_C1__raw_p12__h0.3": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 11,
+    "manual_exact": 5,
+    "exact_selection_gap": 6,
+    "localized_but_no_exact_candidate": 17
+  },
+  "validation__train40_C0.1__raw_p04__h0.3": {
+    "images": 30,
+    "any_localization": 27,
+    "any_exact": 20,
+    "manual_exact": 14,
+    "exact_selection_gap": 6,
+    "localized_but_no_exact_candidate": 7
+  },
+  "validation__train80_C0.1__raw_p04__h0.3": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 18,
+    "manual_exact": 12,
+    "exact_selection_gap": 6,
+    "localized_but_no_exact_candidate": 10
+  },
+  "validation_oracle_union_0_1": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 20,
+    "manual_exact": 14,
+    "exact_selection_gap": 6,
+    "localized_but_no_exact_candidate": 8
+  },
+  "validation_oracle_union_0_2": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 22,
+    "manual_exact": 14,
+    "exact_selection_gap": 8,
+    "localized_but_no_exact_candidate": 6
+  },
+  "validation_oracle_union_0_3": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 20,
+    "manual_exact": 14,
+    "exact_selection_gap": 6,
+    "localized_but_no_exact_candidate": 8
+  },
+  "validation_oracle_union_0_1_2_3": {
+    "images": 30,
+    "any_localization": 28,
+    "any_exact": 22,
+    "manual_exact": 14,
+    "exact_selection_gap": 8,
+    "localized_but_no_exact_candidate": 6
+  },
+  "untouched_reserve_count": 15,
+  "note": "Previous 40-image test outcomes are descriptive diagnostics; all ranker selection takes place on the 30 validation images. Reserve labels were inspected only for partition overlap; no reserve inference."
+}

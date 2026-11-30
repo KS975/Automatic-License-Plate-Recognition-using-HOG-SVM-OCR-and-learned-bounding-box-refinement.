@@ -1,0 +1,52 @@
+[
+  {
+    "ranker": "original_manual",
+    "images": 30,
+    "localized": 21,
+    "exact": 14,
+    "localization_accuracy": 0.7,
+    "exact_accuracy": 0.4666666666666667,
+    "mean_char_similarity": 0.761904761904762,
+    "mean_ranking_seconds": 5.909266671248285e-06
+  },
+  {
+    "ranker": "exact_logistic",
+    "images": 30,
+    "localized": 25,
+    "exact": 19,
+    "localization_accuracy": 0.8333333333333334,
+    "exact_accuracy": 0.6333333333333333,
+    "mean_char_similarity": 0.8293650793650794,
+    "mean_ranking_seconds": 0.00018215103332295258
+  },
+  {
+    "ranker": "two_stage_logistic",
+    "images": 30,
+    "localized": 23,
+    "exact": 18,
+    "localization_accuracy": 0.7666666666666667,
+    "exact_accuracy": 0.6,
+    "mean_char_similarity": 0.7817460317460317,
+    "mean_ranking_seconds": 0.00019141313333269258
+  },
+  {
+    "ranker": "pairwise_logistic",
+    "images": 30,
+    "localized": 22,
+    "exact": 15,
+    "localization_accuracy": 0.7333333333333333,
+    "exact_accuracy": 0.5,
+    "mean_char_similarity": 0.7301587301587301,
+    "mean_ranking_seconds": 0.0001109565333270742
+  },
+  {
+    "ranker": "shallow_boosted_ranker",
+    "images": 30,
+    "localized": 25,
+    "exact": 19,
+    "localization_accuracy": 0.8333333333333334,
+    "exact_accuracy": 0.6333333333333333,
+    "mean_char_similarity": 0.8007936507936508,
+    "mean_ranking_seconds": 0.0005181613999904281
+  }
+]

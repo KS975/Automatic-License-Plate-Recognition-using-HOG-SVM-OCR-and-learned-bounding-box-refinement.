@@ -1,0 +1,11 @@
+{
+  "split": "test",
+  "images": 10,
+  "plate_detection_recall_at_iou_0_5": 0.8,
+  "end_to_end_exact_match_accuracy": 0.3,
+  "mean_normalized_char_similarity": 0.6309,
+  "mean_seconds_per_image": 0.1855,
+  "ocr_model": "RapidOCR PP-OCRv6 small pretrained recognizer",
+  "detector_model": "HOG + LinearSVC trained on 40 OpenALPR US images",
+  "notes": "Exploratory small-sample baseline; no NVIDIA TAO, DeepStream or real-time video deployment."
+}

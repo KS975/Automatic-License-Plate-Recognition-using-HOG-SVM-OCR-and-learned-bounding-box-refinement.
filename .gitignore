@@ -1,0 +1,9 @@
+# Raw benchmark photographs, local dependencies, caches and temporary outputs.
+data/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.part
+.cache/
+.ipynb_checkpoints/

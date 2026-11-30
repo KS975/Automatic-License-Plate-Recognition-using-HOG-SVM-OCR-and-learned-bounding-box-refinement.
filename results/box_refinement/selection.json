@@ -1,0 +1,43 @@
+{
+  "winner": {
+    "configuration": "union_both_boosted",
+    "images": 30,
+    "localized": 29,
+    "exact": 24,
+    "localization_accuracy": 0.9666666666666667,
+    "exact_accuracy": 0.8,
+    "mean_selected_iou": 0.7415639940643408,
+    "mean_char_similarity": 0.919047619047619,
+    "text_only_exact": 24,
+    "selected_refined_count": 26
+  },
+  "baseline": {
+    "configuration": "v2_original",
+    "images": 30,
+    "localized": 25,
+    "exact": 19,
+    "localization_accuracy": 0.8333333333333334,
+    "exact_accuracy": 0.6333333333333333,
+    "mean_selected_iou": 0.6163374342674522,
+    "mean_char_similarity": 0.8293650793650794,
+    "text_only_exact": 19,
+    "selected_refined_count": 0
+  },
+  "paired_exact_match": {
+    "both_exact": 19,
+    "improved": 5,
+    "regressed": 0,
+    "both_incorrect": 6
+  },
+  "refiner_selection": {
+    "model": "extra_trees",
+    "strength": "full",
+    "images": 80,
+    "proposal_coverage_iou_0_5": 76,
+    "proposal_coverage_iou_0_7": 67,
+    "mean_best_iou": 0.7872773366888545,
+    "mean_near_proposal_iou": 0.7344148813521469
+  },
+  "selection_rule": "Maximize validation combined exact matches; then localization count; then mean character similarity. Prefer the earlier configuration if tied.",
+  "test_status": "No previous-test or reserve inference in this refinement study."
+}

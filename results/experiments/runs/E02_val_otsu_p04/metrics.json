@@ -1,0 +1,13 @@
+{
+  "run_id": "E02_val_otsu_p04",
+  "stage": "oracle_ocr",
+  "split": "validation",
+  "task": "ground_truth_crop_ocr",
+  "prep": "otsu_p04",
+  "images": 30,
+  "ocr_only_exact": 11,
+  "ocr_only_accuracy": 0.36666666666666664,
+  "mean_char_similarity": 0.8079364666666667,
+  "mean_seconds": 0.01594083333333333,
+  "median_seconds": 0.014828000000000001
+}

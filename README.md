@@ -1,0 +1,63 @@
+# Expanded automatic license plate recognition study
+
+**V3 box refinement:** [Measured validation results and usage](README_BOX_REFINEMENT.md). The learned box-correction and candidate-ranking pipeline achieves 24/30 exact matches versus the V2 19/30, and 29/30 correct localizations on the same development images.
+
+**Accuracy optimization update:** [Learned candidate ranker results and usage](README_OPTIMIZATION.md). The selected ranker raises validation exact matches from 14/30 to 19/30. The original proposal and expanded study remain in this repository.
+
+**November 29, 2026 revision:** the expanded benchmark and all measured results are now available in [README_RESEARCH.md](README_RESEARCH.md). Start with [the executed results notebook](ALPR_Results_Viewer.ipynb), [experiment summary](results/experiments/OBSERVATIONS.md), [all measured runs](results/experiments/summary.csv), and [the progress log](results/experiments/progress_log.md). The expanded run compares the original 40-image model and the validation-selected 120-image model on the same 40 new images; the expanded model performs worse on this held-out set. Both are retained.
+
+For new experiments, follow the reproduction commands in `README_RESEARCH.md`, which use separate output/model directories. `GITHUB_SETUP.md` explains how to restore and publish the included Git history. The following section preserves the original proposal instructions and historical results. Running the legacy `alpr.py train`/`evaluate` commands directly may overwrite the original model and historical result files.
+
+## Original proposal baseline
+
+This is a small, CPU-only **working prototype** for the intermediate project proposal. Given a still image, it locates one likely US license plate and reads its characters. The idea comes from NVIDIA's [license plate detection and recognition article](https://developer.nvidia.com/blog/creating-a-real-time-license-plate-detection-and-recognition-app/), but the implementation here is different: **HOG + a linear support vector machine (SVM)** for plate detection and a **pretrained RapidOCR recognizer** for text. It does not use NVIDIA TAO, the NVIDIA pretrained plate models, DeepStream, vehicle detection, or video streaming.
+
+## Run it
+
+Python 3.10+ is recommended. Internet access is needed on first install and when downloading the dataset. Run the commands from this folder. For Windows PowerShell:
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe alpr.py download
+.\.venv\Scripts\python.exe alpr.py train
+.\.venv\Scripts\python.exe alpr.py evaluate --split validation
+.\.venv\Scripts\python.exe alpr.py evaluate --split test
+.\.venv\Scripts\python.exe alpr.py predict data/openalpr_us/wts-lg-000139.jpg --output results/my_prediction.jpg
+```
+
+For macOS/Linux, create the environment using `python3 -m venv .venv`, install with `.venv/bin/python -m pip install -r requirements.txt`, and run each `alpr.py` command with `.venv/bin/python`.
+
+The downloaded data goes into `data/openalpr_us/`. A trained detector created in our experiment is included at `models/plate_hog_svm.npz`, so `train` can be skipped when you only want to try `predict` after downloading images.
+
+`predict` can also read a path to a JPG or PNG image of your own. It prints the predicted bounding box and text, then saves an annotated image. The code currently assumes that one dominant plate should be reported per image.
+
+## Experiment
+
+The fixed `manifest.json` identifies **60 labeled images** from the US portion of the [OpenALPR benchmark](https://github.com/openalpr/benchmarks/tree/master/endtoend/us): 40 training, 10 validation, and 10 held-out test images, with no image shared between splits. The `download` command retrieves these images and their bounding-box/text annotations from the public repository. The benchmark repository is [AGPL-3.0 licensed](https://github.com/openalpr/benchmarks/blob/master/LICENSE); the two included annotated examples are modified versions of its images. See `THIRD_PARTY_NOTICES.md` and `OPENALPR_LICENSE.txt`.
+
+The plate detector learns from 120 positive crops (three margins around the annotated plate per training image) and 480 negative crops. The recognizer is a **pretrained RapidOCR model**; we did not train or fine-tune OCR. For each image, the detector proposes candidate boxes, OCR reads the candidates, and a simple score selects one. The score is a hand-written heuristic; the confidence values are not calibrated probabilities.
+
+| Split | Images | Plate detection, IoU ≥ 0.5 | Exact plate text with IoU ≥ 0.5 | Mean normalized text similarity |
+| --- | ---: | ---: | ---: | ---: |
+| Validation | 10 | 8/10 (80%) | 5/10 (50%) | 0.7881 |
+| Held-out test | 10 | 8/10 (80%) | 3/10 (30%) | 0.6309 |
+
+IoU is intersection-over-union between our plate box and the annotated box. Exact-match accuracy counts a success only when **both** IoU ≥ 0.5 and the cleaned text (letters and digits only, uppercase) agrees with the annotation. Mean normalized text similarity is `1 - edit_distance(predicted, actual) / max(lengths)`, averaged over all images. Timing from this run was about 0.19 seconds per test image for detector + OCR inference on this machine, excluding model startup and reading the image; this is **not a real-time video benchmark**. The experiment is small and exploratory, so these numbers are not estimates of general performance.
+
+Detailed individual predictions and aggregate metrics are in `results/*_predictions.csv` and `results/*_metrics.json`. For a concrete success, the test image `wts-lg-000139.jpg` is read as `1268205`. A failure example is `wts-lg-000136.jpg`: the model chooses a nearby “ONLY” sign instead of the plate `CYZ5139`. Two annotated images in `results/` show these boxes visually; `evaluate` generates additional examples.
+
+## Project files
+
+- `alpr.py`: downloader, training, image prediction, and evaluation.
+- `manifest.json`: fixed dataset split.
+- `models/plate_hog_svm.npz`: model weights from the current run.
+- `results/`: real validation/test output from this run.
+- `PROJECT_STATUS.md`: completed work and next steps for the team.
+- `PROPOSAL_TEXT.md`: optional English material for the proposal, describing the actual implementation.
+
+## Sources
+
+- NVIDIA, [Creating a Real-Time License Plate Detection and Recognition App](https://developer.nvidia.com/blog/creating-a-real-time-license-plate-detection-and-recognition-app/) — project inspiration and possible future implementation direction.
+- OpenALPR, [benchmark US images and annotations](https://github.com/openalpr/benchmarks/tree/master/endtoend/us) — data, licensed [AGPL-3.0](https://github.com/openalpr/benchmarks/blob/master/LICENSE).
+- [RapidOCR](https://github.com/RapidAI/RapidOCR) — pretrained character recognizer used in this prototype.

@@ -1,0 +1,12 @@
+{
+  "configuration": "union_best_logistic",
+  "images": 30,
+  "localized": 28,
+  "exact": 23,
+  "localization_accuracy": 0.9333333333333333,
+  "exact_accuracy": 0.7666666666666667,
+  "mean_selected_iou": 0.7658160950746705,
+  "mean_char_similarity": 0.9277777777777778,
+  "text_only_exact": 23,
+  "selected_refined_count": 27
+}

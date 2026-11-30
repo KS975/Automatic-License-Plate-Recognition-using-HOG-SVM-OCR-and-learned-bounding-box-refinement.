@@ -1,0 +1,12 @@
+{
+  "train_images": 80,
+  "real_near_proposals": 187,
+  "synthetic_jitter_proposals": 2880,
+  "real_iou_threshold": 0.25,
+  "jitter_per_image_max": 36,
+  "compact_features": 523,
+  "hog_plus_compact_features": 1279,
+  "real_sample_weight": 6,
+  "folds": 5,
+  "seed": 20261129
+}

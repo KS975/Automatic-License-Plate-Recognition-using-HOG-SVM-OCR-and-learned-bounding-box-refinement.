@@ -1,0 +1,10 @@
+{
+  "ranker": "original_manual",
+  "images": 30,
+  "localized": 21,
+  "exact": 14,
+  "localization_accuracy": 0.7,
+  "exact_accuracy": 0.4666666666666667,
+  "mean_char_similarity": 0.761904761904762,
+  "mean_ranking_seconds": 5.909266671248285e-06
+}

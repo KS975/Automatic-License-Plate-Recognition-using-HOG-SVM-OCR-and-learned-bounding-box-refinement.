@@ -1,0 +1,6 @@
+Source: OpenALPR benchmarks US dataset, AGPL-3.0. Display regions cropped and boxes added for analysis.
+https://github.com/openalpr/benchmarks/tree/9790ed20d475be1e940a7e2a3f492a97c2ebed9b/endtoend/us
+wts-lg-000131.jpg
+wts-lg-000188.jpg
+wts-lg-000041.jpg
+316b64c0-55bf-4079-a1c0-d93f461a576f.jpg
