@@ -1,38 +1,20 @@
-ALPR V3 — 教授反馈补充实验更新包
-2026-11-30
+ALPR 最终提交：在现有 V3 + 上次三模型实验版本上覆盖更新
+================================================
+这不是完整仓库。解压后把文件合并进已有项目根目录；保留原来的代码、models、results 与实验记录。
+report 子文件夹请合并。若你们后来独立改过 README，请合并顶部的最终提交入口后再上传。
 
-一、如何更新你现有的 GitHub 项目
-1. 打开原有 V3 仓库根目录（能直接看到 alpr.py、README.md、models/、results/ 的那一级）。
-2. 将本 ZIP 内所有文件和文件夹解压到该根目录；系统提示同名文件时选择覆盖。
-   models 和 results 等目录应合并，不能删除原目录。ZIP 不是独立的完整项目，仍依赖 V3 已有文件。
-3. 打开 README_FINAL_EVALUATION.md，查看新实验、方法说明、运行命令和完整数据集链接。
-4. 打开 ALPR_Results_Viewer.ipynb，可以直接查看已保存的实验输出和图表；可在 Colab 或本地重新执行。
-5. 用 report/ALPR_Research_Summary_Revised.docx 修改真实作者名单及第 5 页组员贡献，删除填写提示，再导出 PDF。
-   report/ALPR_Research_Summary_Revised.pdf 是当前预览稿（四页正文 + 一页贡献说明）。
+一、交给教授
+1. 论文：report/ALPR_Research_Summary_Revised.pdf。正文四页，第五页是小组分工。
+2. Google Colab：https://colab.research.google.com/github/KS975/Automatic-License-Plate-Recognition-using-HOG-SVM-OCR-and-learned-bounding-box-refinement./blob/master/ALPR_Results_Viewer.ipynb
+3. GitHub：https://github.com/KS975/Automatic-License-Plate-Recognition-using-HOG-SVM-OCR-and-learned-bounding-box-refinement.
+论文和 README 中已经放入上述两个链接，以及固定版本的数据集链接。
 
-二、主要更新文件
-- compare_rankers.py: 在相同训练与验证候选框上比较三种模型，共 15 个参数组合。
-- predict_final.py: 使用锁定的最终排序模型运行单张图片推理。
-- evaluate_model_exploration.py: 验证集完整推理复现及独立保留集测试。
-- make_feedback_figures.py: 使用实际实验输出生成流程图、阶段示例、对比和参数实验图。
-- models/model_exploration/final_ranker.joblib: 新实验锁定的排序模型（仍选用 V3 的梯度提升配置）。
-- results/model_exploration/: 全部 15 组实验记录、逐图预测、冻结与复现记录、独立测试结果、5 张图、进度日志。
-- README.md、PROJECT_STATUS.md、GITHUB_SETUP.md、THIRD_PARTY_NOTICES.md、ALPR_Results_Viewer.ipynb: 已更新。
-- README_FINAL_EVALUATION.md、report/: 教授反馈对应说明与英文报告稿。
+二、你还没有 Google Colab 分享链接也可以
+1. 把本包内容上传/合并到仓库现有的 master 分支；不要只上传 ZIP。ALPR_Results_Viewer.ipynb 在仓库根目录。
+2. 从 README 点 Open in Google Colab，选择 Runtime → Run all。默认模式不重新训练模型；预期屏幕上能看到 222 张的分组表、24/30 验证和 6/15 最终完整识别。可选的 Figure 2 实测开关只测一张开发图。
+3. 在无痕窗口测试 PDF、Colab 和 GitHub 是否可见。若是私有仓库，应给教授仓库访问权限。若老师要 Google Drive 直接分享链接：打开 https://colab.research.google.com/ → File → Upload notebook，上传本包的 ipynb；用 File → Save a copy in Drive（如需要），再 Share → 赋予老师 Viewer 权限并复制链接。若使用这一路径，将实际分享链接随 PDF 和 GitHub 链接一起交。
+4. 如果以后更改了默认分支（目前是 master），或仓库名/Notebook 路径与给定地址不同，请用实际公开地址更新 Colab 链接。默认复算部分也可只上传 ipynb，不依赖仓库或图像下载。可选实测需要完整项目和模型。
 
-三、上传 GitHub
-检查更新后的文件，再在仓库根目录运行：
-    git status
-    git add .
-    git commit -m "Address professor feedback with model comparison and fresh evaluation"
-    git push
-原始数据在 data/ 下，已有 .gitignore；不要将数据、虚拟环境或临时文件加入提交。
-提交 Canvas 前请确认教授能够访问报告内的 GitHub 链接，并能看到本次更新后的文件。
-
-四、实验结果摘要
-三种模型：Logistic Regression、Random Forest、Histogram Gradient Boosting。
-30 张验证图：最高完整识别 24/30 (80.0%)；Random Forest 与 V3 Boosting 并列，按固定规则保留 V3。
-15 张独立保留图：最终模型正确定位 13/15，完整识别 6/15 (40.0%)；V1 为 3/15 (20.0%)。
-最后 15 张图已用于独立测试，不再用于调整模型；所有失败样本结果均已记录。
-
-本更新包基于 V3 提交 d073f771d841b9239b65eccbe504116f2628c6b3。保留原项目和历史实验文件。
+三、进度记录
+本次修改历史在 results/final_submission_progress.md。保留原来的 runs/、console logs、selection.json 和 manifests。
+本次没有新训练模型；只重跑了一张开发图、重新核对已有统计。请不要把 80% 写成独立测试准确率；最终结果是 6/15（40%），13/15 是定位数。

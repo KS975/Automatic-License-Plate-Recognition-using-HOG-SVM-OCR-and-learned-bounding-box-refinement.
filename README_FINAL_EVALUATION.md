@@ -1,26 +1,38 @@
-# Professor feedback experiment
+# Model exploration and final evaluation
 
-ECEGR 4750, Seattle University | November 30, 2026
+ECEGR 4750, Seattle University | Model comparison: November 30, 2026 · Final paper and results companion: December 3, 2026
 
 This supplement extends the V3 repository without replacing its detector, box refiner, OCR model, historical measurements or prior progress logs. It answers the instructor's request for three model explorations, hyperparameter comparisons, a block diagram and measured performance metrics. The selected configuration was frozen before the new 15-image evaluation.
 
 ## Dataset and code
 
 - **Dataset:** [OpenALPR benchmarks, US subset, pinned revision 9790ed2](https://github.com/openalpr/benchmarks/tree/9790ed20d475be1e940a7e2a3f492a97c2ebed9b/endtoend/us), containing photographs, box coordinates and plate strings. [Upstream repository and license](https://github.com/openalpr/benchmarks). The full catalog has 222 pairs; `manifest_expanded.json` records their exact partitions.
-- **Team code:** [GitHub repository](https://github.com/KS975/Automatic-License-Plate-Recognition-using-HOG-SVM-OCR-and-learned-bounding-box-refinement.). The feedback files need to be committed and pushed to the accessible repository branch by the team. This URL was supplied by the project owner.
-- Open [ALPR_Results_Viewer.ipynb](ALPR_Results_Viewer.ipynb) for the saved results (the viewer requires pandas and IPython, available in Colab) and [report/ALPR_Research_Summary_Revised.pdf](report/ALPR_Research_Summary_Revised.pdf) for the paper. The Word source is alongside the PDF.
+- **Team code:** [GitHub repository](https://github.com/KS975/Automatic-License-Plate-Recognition-using-HOG-SVM-OCR-and-learned-bounding-box-refinement.). The paper and notebook link to this project.
+- **Results companion:** [open in Colab](https://colab.research.google.com/github/KS975/Automatic-License-Plate-Recognition-using-HOG-SVM-OCR-and-learned-bounding-box-refinement./blob/master/ALPR_Results_Viewer.ipynb) or [get the executed notebook](ALPR_Results_Viewer.ipynb). The paper is available as [PDF](report/ALPR_Research_Summary_Revised.pdf) and [Word](report/ALPR_Research_Summary_Revised.docx).
 
-The original detector used 40 training images. The 80 additional training images supplied out-of-fold refined candidate boxes for ranker fitting. Development validation contains 30 images. The examined 40-image test and original 10-image historical test are kept separate. Of the 22 reserve images, seven had normalized plate labels shared with active partitions, so the 15 label-disjoint images were frozen for final independent evaluation. All 15 were used.
+| Mutually exclusive photo group | Count | Purpose |
+|---|---:|---|
+| Original train | 40 | Original detector. |
+| Additional train | 80 | Box correction and ranker fitting. Together with the first row: 120 training photos. |
+| Development validation | 30 | Selected models; includes the original 10 validation images. |
+| Earlier test | 40 | Evaluated the expanded detector; later used only for retrospective analysis. |
+| Original test | 10 | Separate pilot test. |
+| Eligible reserve | 15 | Independent evaluation after model selection. |
+| Excluded reserve | 7 | Normalized plate text also occurred in active partitions. |
+| **Total distinct photos** | **222** | The reserve totals 22; the pilot 60 are already represented. |
 
-## How each component works
+A plate crop is not a new photograph. Ranker training used 1,905 alternatives from 80 photos; validation used 714 from 30. The 40/80/120 detector runs used nested subsets of the training pool.
+
+## How each Figure 1 block works
 
 ![Block diagram](results/model_exploration/figures/01_pipeline_block.png)
 
-1. **HOG + linear SVM:** the detector scans multiscale windows and retains up to eight candidate regions after nonmaximum suppression.
-2. **Extra Trees box regression:** use local image appearance, gradients and geometry to estimate center displacement and size correction. Preserve the original crop and generate 60% and 100% corrections.
-3. **RapidOCR:** a pretrained recognizer reads the original and adjusted regions. Crops use 4% padding and minimum height 110 pixels. OCR weights remain unchanged.
-4. **Candidate ranking:** the learned classifier receives 33 features (detector and OCR scores, text lengths, crop geometry and agreement among alternatives). Select the candidate with the highest predicted probability of a correct box and complete text. Ground-truth labels are used for training targets and evaluation only.
-5. **Evaluation:** compare the final output against the annotated box and normalized string.
+1. **Input image:** one color photograph is supplied, without reference text or box coordinates.
+2. **HOG + linear SVM:** local edge directions describe windows. A classifier scores them; suppress overlapping windows and keep up to eight plate candidates.
+3. **Extra Trees refiner:** randomized regression trees predict shifts and size corrections. Keep the original and 60%/100% corrections.
+4. **RapidOCR:** a pretrained optical character recognizer reads the possible crops with a 4% margin; it returns text and confidence.
+5. **Candidate ranker:** score each crop using 33 features including scores, text agreement and box geometry.
+6. **Final prediction:** the highest-ranked crop provides one box and one normalized plate string. Only the dashed evaluation step sees the reference answer.
 
 **Measured validation example:** on `wts-lg-000165.jpg`, the original region clipped the last characters (`CGT20`). The learned correction expanded the region, and recognition returned `CGT2069`; IoU rose from 0.375 to 0.769. It is a development example, not a claim about independent-test accuracy. Image source and licensing are recorded in `results/model_exploration/figures/PHOTO_SOURCES.txt`.
 

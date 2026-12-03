@@ -1,4 +1,25 @@
-# Expanded automatic license plate recognition study
+# Automatic License Plate Recognition with Learned Candidate Ranking
+
+[Final paper (PDF)](report/ALPR_Research_Summary_Revised.pdf) · [Editable Word paper](report/ALPR_Research_Summary_Revised.docx) · [Open in Google Colab](https://colab.research.google.com/github/KS975/Automatic-License-Plate-Recognition-using-HOG-SVM-OCR-and-learned-bounding-box-refinement./blob/master/ALPR_Results_Viewer.ipynb) · [Download or preview the notebook](ALPR_Results_Viewer.ipynb) · [Pinned dataset](https://github.com/openalpr/benchmarks/tree/9790ed20d475be1e940a7e2a3f492a97c2ebed9b/endtoend/us)
+
+**Start with the paper for the four-page study and the fifth-page team contributions.** To reproduce its tables, open the notebook and choose **Runtime → Run all**. The review works in a new Colab runtime using included saved measurements (no training or model installation). When run from the project, it reads the repository files directly. The optional final demo runs actual image-to-text inference on the Figure 2 development photo using the V3 model and the pinned dependencies. It is separate from reproducing the final test metrics.
+
+## Combined results
+
+| Pipeline | Development exact (30 photos) | Independent exact (15 photos) | Independent localized (15 photos) |
+|---|---:|---:|---:|
+| V1 manual ranking | 14/30 | 3/15 | 13/15 |
+| V2 learned ranking, original crops | 19/30 | 1/15 | 8/15 |
+| V3 learned ranking, refined crops | 24/30 | 6/15 | 13/15 |
+
+The seven-leaf boosted model remained selected after testing three ranker families and 15 settings. On the final photographs, it recovered three exact reads that V1 missed without losing any V1 exact reads. Seven of its nine failures were correctly located but misread; two missed the box. The small independent result is a still-image benchmark, not a video speed or general-purpose accuracy claim.
+
+- **Why the counts differ:** Table 1 of the paper and Section 1 of the notebook account for all 222 distinct source images, including the pilot and seven excluded reserve images.
+- **What the model does:** Figures 1–2 and the section immediately after the dataset description explain the six stages and illustrate the difference between a good-looking score and a complete plate read.
+- **Evidence:** [Per-image final predictions](results/model_exploration/fresh_test_predictions.csv), [complete model grid](results/model_exploration/validation_grid.csv), [unsuccessful earlier trials](results/experiments/OBSERVATIONS.md), [experiment protocol](README_FINAL_EVALUATION.md) and [final revision record](results/final_submission_progress.md).
+- **AI disclosure, references and team contributions:** pages 4–5 of the paper.
+
+## Research history and previous versions
 
 **Professor-feedback supplement (November 30, 2026):** [Three-model exploration, hyperparameters, workflow diagram and fresh test](README_FINAL_EVALUATION.md). Fifteen ranking configurations were compared on the same development data. The existing V3 histogram-boosted ranker remained selected (24/30 validation exact matches). On 15 untouched, label-disjoint reserve images, the locked model recognized 6/15 plates and localized 13/15; the original manual-ranking baseline recognized 3/15. The full replay matched all 30 saved validation predictions. See the [updated results notebook](ALPR_Results_Viewer.ipynb), [full experiment grid](results/model_exploration/validation_grid.csv), [fresh-test results](results/model_exploration/fresh_test_comparison.json), and [revised research summary](report/ALPR_Research_Summary_Revised.pdf). Run `predict_final.py` for the selected pipeline. Earlier experiments remain available below.
 

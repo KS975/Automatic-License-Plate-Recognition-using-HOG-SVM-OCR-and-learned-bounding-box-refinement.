@@ -8,13 +8,14 @@
 - Compared Logistic Regression, Random Forest and Histogram Gradient Boosting on the same 1,905 out-of-fold training candidates and 714 validation candidates. Evaluated 15 hyperparameter combinations. The existing seven-leaf boosted ranker was retained using the predefined validation selection rule.
 - Replayed all 30 selected validation predictions from original images. Every text and bounding box matched the cached experiment.
 - After locking the selection, evaluated V1, V2, V3 and the selected ranker on the same 15 never-before-predicted reserve images. Exact matches were 3, 1, 6 and 6, respectively. The selected pipeline localized 13/15. Validation accuracy (80%) must not be confused with fresh-test exact accuracy (40%).
-- Added a block diagram, actual step-by-step example, model comparison, hyperparameter and fresh-test plots; updated the executed results notebook and four-page report plus contribution-page draft.
+- Added a block diagram, actual step-by-step example, model comparison, hyperparameter and fresh-test plots; updated the executed results notebook and four-page report plus the team’s separate contribution page.
 
-## Submission checks
+## Final submission materials
 
-- Review [README_FINAL_EVALUATION.md](README_FINAL_EVALUATION.md) and the revised PDF/Word paper in `report/`.
-- Push the supplement to the team's existing GitHub repository and ensure the instructor can access the appropriate branch.
-- Confirm the actual author list and every teammate's contributions before submission.
+- Four-page study and the team’s contribution page: [PDF](report/ALPR_Research_Summary_Revised.pdf) and [Word](report/ALPR_Research_Summary_Revised.docx).
+- Results companion: [Colab](https://colab.research.google.com/github/KS975/Automatic-License-Plate-Recognition-using-HOG-SVM-OCR-and-learned-bounding-box-refinement./blob/master/ALPR_Results_Viewer.ipynb) or the [executed notebook](ALPR_Results_Viewer.ipynb). The notebook runs in a fresh directory and also supports repository mode.
+- [Final revision record](results/final_submission_progress.md): evidence for the data split, block-by-block report, error analysis, and the independent validation-example replay.
+- For handoff, upload the update to the branch linked above and test both the GitHub and Colab links with the instructor’s access level.
 
 ## Remaining research limitations
 
